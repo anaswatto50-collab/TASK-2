@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.hero {
+  height: 550px;
+  padding: 45px 120px 0;
+  background: #ffffff url('./images/hero-bg.svg') no-repeat center top / cover;
+}
+
+.navbar, .hero-text {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 30px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.btn-contact {
+  background: #2554e8;
+  color: #fff !important;
+  padding: 12px 28px;
+  border-radius: 50px;
+}
+
+.hero-text {
+  margin-top: 105px;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #111;
+}
