@@ -541,3 +541,191 @@
   color: #888;
   text-decoration: none;
 }
+/* =========================================
+   RESPONSIVE DESIGN (TABLET & MOBILE)
+   ========================================= */
+
+/* 1. Tablet View (1024px aur us se choti screens) */
+@media (max-width: 1024px) {
+  .about-project {
+    gap: 50px;
+    padding: 80px 30px;
+  }
+
+  .process-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns upar, 2 neeche */
+    gap: 35px;
+  }
+
+  .checkerboard-section,
+  .next-projects {
+    grid-template-columns: 1fr; /* Ek ke neeche ek card */
+  }
+
+  .cb-white {
+    display: none; /* Choti screen par khali white dabbe hatane ke liye */
+  }
+
+  .footer-main {
+    gap: 40px;
+  }
+
+  .footer-right img {
+    width: 360px;
+  }
+}
+
+/* 2. Mobile View (768px aur us se choti screens) */
+@media (max-width: 768px) {
+  /* Navbar & Hero */
+  .navbar {
+    padding: 20px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .hero-text {
+    padding: 40px 20px 10px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  /* Purple Phones Banner */
+  .phones-showcase {
+    margin-top: 35px;
+  }
+
+  .phones-showcase img {
+    height: 280px;
+  }
+
+  /* About Project Section */
+  .about-project {
+    flex-direction: column;
+    padding: 60px 20px;
+    gap: 40px;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .info-block {
+    margin-bottom: 30px;
+  }
+
+  /* Design Process Section */
+  .design-process {
+    padding: 60px 20px;
+  }
+
+  .design-process h2 {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr; /* Mobile par 1 column */
+    gap: 28px;
+  }
+
+  /* Research, Personas, Ideation, Wireframing, Visual Design */
+  .research-section,
+  .wireframing-section,
+  .prototyping-section,
+  .visual-design-section,
+  .conclusion-section {
+    padding: 55px 20px;
+  }
+
+  .research-container h2,
+  .conclusion-section h2 {
+    font-size: 26px;
+  }
+
+  .research-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .research-cards img {
+    width: 100%;
+  }
+
+  /* Checkerboard Blue & Purple Boxes */
+  .cb-box {
+    min-height: auto;
+    padding: 60px 24px;
+  }
+
+  .cb-content h2 {
+    font-size: 24px;
+  }
+
+  /* Next Projects Cards */
+  .project-card {
+    height: 520px;
+    padding: 45px 24px 0 24px;
+  }
+
+  .health-circle {
+    width: 340px;
+  }
+
+  .health-phone {
+    width: 270px;
+  }
+
+  /* Thank You & Footer */
+  .thankyou-footer {
+    padding: 0 20px 35px 20px;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 50px;
+  }
+
+  .footer-left {
+    padding-top: 60px;
+  }
+
+  .footer-left h2 {
+    font-size: 36px;
+  }
+
+  .footer-left .sub-text {
+    margin-bottom: 30px;
+  }
+
+  .footer-left .cta-text {
+    font-size: 18px;
+  }
+
+  .footer-right {
+    padding-top: 0;
+    width: 100%;
+  }
+
+  .footer-right img {
+    width: 100%;
+  }
+
+  .decor-pill {
+    display: none; /* Mobile par side overflow bachane ke liye */
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
