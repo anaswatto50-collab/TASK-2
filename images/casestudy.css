@@ -56,3 +56,498 @@
   line-height: 1.15;
   color: #111;
 }
+.phones-showcase {
+  width: 100%;
+  margin-top: 60px;
+}
+
+.phones-showcase img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/* About Project Section */
+.about-project {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 110px 40px 100px 40px; /* Purple section se exact top gap */
+  gap: 120px; /* Services aur Overview ke darmiyan exact gap */
+}
+
+.about-left {
+  width: 240px;
+  flex-shrink: 0;
+}
+
+/* Services, Launch date aur Tools used ke darmiyan exact gap */
+.info-block {
+  margin-bottom: 48px;
+}
+
+.info-block:last-child {
+  margin-bottom: 0;
+}
+
+.about-project h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.about-project p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #555;
+}
+
+/* 5 Icons Grid (Exact Figma size aur gap) */
+/* 5 Icons Grid (Exact Figma 65x65 size) */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 65px);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.tools-grid img {
+  width: 65px;
+  height: 65px;
+  border-radius: 12px;
+  display: block;
+}
+
+
+.about-right {
+  max-width: 540px;
+}
+/* Design Process Section */
+.design-process {
+  width: 100%;
+  background-color: #FFF9F3; /* Figma ka exact cream background */
+  padding: 95px 40px;
+}
+
+.process-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.design-process h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 65px;
+}
+
+.process-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+.process-col h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Dot aur text ke darmiyan exact gap */
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 18px;
+}
+
+.process-col .dot {
+  width: 12px;  /* Figma ke 13px ke bilkul barabar */
+  height: 12px;
+  background-color: #2554e8; /* Gehra Primary color */
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+
+.process-col ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.process-col ul li {
+  font-size: 14px;
+  color: #555;
+  line-height: 2;
+}
+/* Research and Analysis Section */
+.research-section {
+  width: 100%;
+  padding: 50px 40px 90px 40px; /* Upar wale section se exact kam gap */
+}
+
+.research-container {
+  max-width: 1000px; /* Upar wale Design Process ke bilkul barabar width */
+  margin: 0 auto;
+}
+
+.ucd-tag {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2554e8;
+  margin-bottom: 4px; /* Heading ke bilkul qareeb */
+}
+
+.research-container h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 16px;
+}
+
+.research-container p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #555;
+  margin-bottom: 28px; /* Paragraph aur images ke darmiyan exact kam gap */
+}
+
+.research-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.research-cards img {
+  width: calc(50% - 14px);
+  height: auto;
+  border-radius: 18px;
+  display: block;
+}
+/* User Personas Section Top Gap Adjustment */
+.persona-section {
+  padding-top: 20px;
+}
+/* Low-Fidelity Wireframing Section */
+.wireframing-section {
+  width: 100%;
+  background-color: #FCFBFB; /* Figma ka exact halka background */
+  padding: 90px 40px;
+}
+
+.wireframe-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+}
+/* Iterative Prototyping Section */
+.prototyping-section {
+  width: 100%;
+  padding: 90px 40px 50px 40px; /* Figma ke exact 450px frame height ke mutabiq */
+}
+
+.prototyping-section p {
+  margin-bottom: 0;
+}
+/* Visual Design Section */
+.visual-design-section {
+  width: 100%;
+  background-color: #FCFBFB; /* Figma ke exact background ke mutabiq */
+  padding: 90px 40px;
+}
+
+.visual-design-section p {
+  margin-bottom: 40px; /* Paragraph aur card ke darmiyan exact gap */
+}
+/* Implementation & Evaluation Checkerboard Section */
+.checkerboard-section {
+  display: grid;
+  grid-template-columns: 700fr 740fr; /* Figma ke exact 700px aur 740px ratio ke mutabiq */
+  width: 100%;
+}
+
+.cb-box {
+  min-height: 600px; /* Figma ke exact H: 600 ke mutabiq */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.cb-blue {
+  background-color: #2554E8; /* Figma Primary Fill */
+  color: #ffffff;
+}
+
+.cb-purple {
+  background-color: #AE6BF7; /* Figma ka exact bright lavender-purple color */
+  color: #ffffff;
+}
+
+
+.cb-white {
+  background-color: #ffffff;
+}
+
+.cb-content {
+  width: 100%;
+  max-width: 442px; /* Figma ke exact W: 442 text box ke mutabiq */
+}
+
+.cb-content h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.cb-content p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.92);
+}
+/* Conclusion Section */
+.conclusion-section {
+  width: 100%;
+  background-color: #FFF9F3; /* Figma ka exact FFF9F3 cream background */
+  padding: 95px 40px; /* Figma ke exact Y: 100 aur H: 419 ke mutabiq */
+}
+
+.conclusion-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2554E8; /* Figma ka exact Primary Blue color */
+  margin-bottom: 15px; /* Figma ke exact Gap: 15 ke mutabiq */
+}
+
+.conclusion-section p {
+  margin-bottom: 0;
+}
+/* Next Projects Section */
+.next-projects {
+  display: grid;
+  grid-template-columns: 700fr 740fr;
+  width: 100%;
+}
+
+.project-card {
+  position: relative;
+  height: 600px;
+  overflow: hidden;
+  padding: 65px 80px 0 80px;
+}
+
+.card-header {
+  position: relative;
+  z-index: 3;
+}
+
+.card-health {
+  background-color: #2554E8;
+  color: #ffffff;
+}
+
+.card-ecommart {
+  background-color: #161618;
+  color: #ffffff;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 9px 18px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.badge-green {
+  background-color: #21CCAC;
+  color: #ffffff;
+}
+
+.badge-orange {
+  background-color: #F49342;
+  color: #ffffff;
+}
+
+.project-card h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Health Link Mockup & Circle */
+.health-circle {
+  position: absolute;
+  width: 440px;
+  bottom: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.health-phone {
+  position: absolute;
+  width: 345px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: block;
+}
+
+/* E-ComMart 2 Pure Black Circles (#070707) + Headphones Card */
+.ecom-circle-big {
+  position: absolute;
+  width: 488px;
+  height: 488px;
+  background-color: #070707;
+  border-radius: 50%;
+  bottom: 15px; /* Bilkul neeche se nahi balkay thora upar ki taraf */
+  left: 55px;
+  z-index: 1;
+}
+
+.ecom-circle-small {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background-color: #070707;
+  border-radius: 50%;
+  top: 135px; /* Jahan "Website Design" likha hai wahan se neeche ki taraf */
+  right: 45px;
+  z-index: 1;
+}
+
+.ecom-mockup {
+  position: absolute;
+  width: 460px;
+  bottom: 0; /* Bilkul neeche border patti ke saath chipka hua */
+  left: 53%;
+  transform: translateX(-50%);
+  border-radius: 26px 26px 0 0;
+  z-index: 2;
+  display: block;
+}
+
+/* Thank You & Footer Section */
+.thankyou-footer {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 134px 40px 45px 40px; /* Figma ke exact Y: 134 ke mutabiq */
+}
+
+.footer-container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 90px;
+}
+
+.footer-left h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.footer-left .sub-text {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.footer-left .cta-text {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #111;
+  margin-bottom: 35px;
+}
+
+.btn-touch {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 60px;
+  background-color: #2554E8;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 50px;
+  text-decoration: none;
+}
+
+/* Man Image & Exact Figma Decorative Pill Shapes */
+.footer-right {
+  position: relative;
+}
+
+.footer-right img {
+  width: 460px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 24px;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+.decor-pill {
+  position: absolute;
+  border-radius: 30px;
+  z-index: 1;
+}
+
+/* Top Horizontal Pill (110x34) - Upar wale section ki border aur man photo ke saath */
+.pill-top {
+  width: 110px;
+  height: 34px;
+  border: 1.5px solid #B5A8F8;
+  top: -134px; /* Bilkul E-ComMart section ki border patti se chipka hua */
+  right: 25px;
+}
+
+/* Left Vertical Pill (55x178) - Man photo ke left side par thore fasle par */
+.pill-left-vertical {
+  width: 55px;
+  height: 178px;
+  border: 1.5px solid #5B7DF2;
+  left: -82px;
+  bottom: 15px;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  font-size: 13px;
+  color: #888;
+}
+
+.footer-links {
+  display: flex;
+  gap: 28px;
+}
+
+.footer-links a {
+  color: #888;
+  text-decoration: none;
+}
