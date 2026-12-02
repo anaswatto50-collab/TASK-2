@@ -403,46 +403,27 @@
   display: block;
 }
 
-/* E-ComMart 2 Pure Black Circles (#070707) + Headphones Card */
-.ecom-circle-big {
-  position: absolute;
-  width: 488px;
-  height: 488px;
-  background-color: #070707;
-  border-radius: 50%;
-  bottom: 15px; /* Bilkul neeche se nahi balkay thora upar ki taraf */
-  left: 55px;
-  z-index: 1;
+/* Right Card: E-ComMart Full Image */
+.card-ecommart-img {
+  padding: 0;
+  background-color: #161618;
 }
 
-.ecom-circle-small {
-  position: absolute;
-  width: 400px;
-  height: 400px;
-  background-color: #070707;
-  border-radius: 50%;
-  top: 135px; /* Jahan "Website Design" likha hai wahan se neeche ki taraf */
-  right: 45px;
-  z-index: 1;
-}
-
-.ecom-mockup {
-  position: absolute;
-  width: 460px;
-  bottom: 0; /* Bilkul neeche border patti ke saath chipka hua */
-  left: 53%;
-  transform: translateX(-50%);
-  border-radius: 26px 26px 0 0;
-  z-index: 2;
+.card-ecommart-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
+
+
 
 /* Thank You & Footer Section */
 .thankyou-footer {
   position: relative;
   width: 100%;
   background-color: #ffffff;
-  padding: 134px 40px 45px 40px; /* Figma ke exact Y: 134 ke mutabiq */
+  padding: 0 40px 45px 40px;
 }
 
 .footer-container {
@@ -453,9 +434,13 @@
 .footer-main {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   gap: 60px;
   margin-bottom: 90px;
+}
+
+.footer-left {
+  padding-top: 130px;
 }
 
 .footer-left h2 {
@@ -496,13 +481,14 @@
 /* Man Image & Exact Figma Decorative Pill Shapes */
 .footer-right {
   position: relative;
+  padding-top: 34px;
 }
 
 .footer-right img {
-  width: 460px;
+  width: 454px;
   max-width: 100%;
   height: auto;
-  border-radius: 24px;
+  border-radius: 30px;
   display: block;
   position: relative;
   z-index: 2;
@@ -514,40 +500,44 @@
   z-index: 1;
 }
 
-/* Top Horizontal Pill (110x34) - Upar wale section ki border aur man photo ke saath */
+/* Top Horizontal Pill (110x34) */
 .pill-top {
   width: 110px;
   height: 34px;
   border: 1.5px solid #B5A8F8;
-  top: -134px; /* Bilkul E-ComMart section ki border patti se chipka hua */
+  top: 0;
   right: 25px;
 }
 
-/* Left Vertical Pill (55x178) - Man photo ke left side par thore fasle par */
+/* Left Vertical Pill (55x178) - Man photo se 20px ke saaf gap par */
 .pill-left-vertical {
   width: 55px;
   height: 178px;
   border: 1.5px solid #5B7DF2;
-  left: -82px;
-  bottom: 15px;
+  left: -75px; /* 55px width + 20px ka saaf gap */
+  bottom: 85px;
 }
 
-/* Bottom Copyright Bar */
+
+/* Bottom Line & Social Links */
 .footer-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  border-top: 1px solid #EAEAEA;
   padding-top: 25px;
   font-size: 13px;
   color: #888;
 }
 
-.footer-links {
+.footer-links,
+.footer-socials {
   display: flex;
   gap: 28px;
 }
 
-.footer-links a {
+.footer-links a,
+.footer-socials a {
   color: #888;
   text-decoration: none;
 }
