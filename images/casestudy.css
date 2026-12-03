@@ -416,44 +416,48 @@
   display: block;
 }
 
-
-
-/* Thank You & Footer Section */
+/* Thank You & Footer Section (Exact Figma 1137x523 Layout) */
 .thankyou-footer {
-  position: relative;
   width: 100%;
   background-color: #ffffff;
-  padding: 0 40px 45px 40px;
+  padding: 54px 40px 45px 40px; /* Figma ke exact Y: 54 top gap ke mutabiq */
 }
 
 .footer-container {
-  max-width: 1140px;
+  max-width: 1137px; /* Figma ke exact W: 1137 ke mutabiq */
   margin: 0 auto;
 }
 
 .footer-main {
+  position: relative;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 60px;
-  margin-bottom: 90px;
+  min-height: 523px; /* Figma ke exact H: 523 ke mutabiq */
+  margin-bottom: 50px;
 }
 
+/* Left Side Text (X: 0, Y: 97, Spacing: 50) */
 .footer-left {
-  padding-top: 130px;
+  padding-top: 97px;
+  max-width: 619px;
+}
+
+.footer-top-text {
+  margin-bottom: 50px; /* Figma Spacing: 50 */
 }
 
 .footer-left h2 {
   font-size: 48px;
   font-weight: 700;
   color: #111;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .footer-left .sub-text {
   font-size: 15px;
   color: #555;
-  margin-bottom: 50px;
+  margin: 0;
 }
 
 .footer-left .cta-text {
@@ -461,15 +465,15 @@
   font-weight: 500;
   line-height: 1.5;
   color: #111;
-  margin-bottom: 35px;
+  margin-bottom: 50px; /* Figma Spacing: 50 */
 }
 
 .btn-touch {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  width: 250px;
-  height: 60px;
+  width: 240px;
+  height: 56px;
   background-color: #2554E8;
   color: #ffffff;
   font-size: 15px;
@@ -478,17 +482,18 @@
   text-decoration: none;
 }
 
-/* Man Image & Exact Figma Decorative Pill Shapes */
+/* Right Side Man Photo (454x506, X: 683, Y: 17) + 2 Exact Pills */
 .footer-right {
   position: relative;
-  padding-top: 34px;
+  padding-top: 17px; /* Figma ke exact Y: 17 ke mutabiq */
+  flex-shrink: 0;
 }
 
 .footer-right img {
-  width: 454px;
-  max-width: 100%;
-  height: auto;
-  border-radius: 30px;
+  width: 454px; /* Figma ke exact W: 454 */
+  height: 506px; /* Figma ke exact H: 506 */
+  object-fit: cover;
+  border-radius: 30px; /* Figma Corner radius: 30 */
   display: block;
   position: relative;
   z-index: 2;
@@ -497,25 +502,26 @@
 .decor-pill {
   position: absolute;
   border-radius: 30px;
-  z-index: 1;
+  z-index: 5; /* Man photo (z-index: 2) ke UPAR dikhane ke liye */
+  pointer-events: none;
 }
 
-/* Top Horizontal Pill (110x34) */
+/* Top-Right Horizontal Pill (110x34) - Man photo ke top-right corner ke upar */
 .pill-top {
   width: 110px;
   height: 34px;
-  border: 1.5px solid #B5A8F8;
+  border: 1.5px solid #AE6BF7;
   top: 0;
-  right: 25px;
+  right: 0;
 }
 
-/* Left Vertical Pill (55x178) - Man photo se 20px ke saaf gap par */
+/* Left Vertical Pill (55x178) - Man photo ke left side ke upar overlap karti hui */
 .pill-left-vertical {
   width: 55px;
   height: 178px;
-  border: 1.5px solid #5B7DF2;
-  left: -75px; /* 55px width + 20px ka saaf gap */
-  bottom: 85px;
+  border: 1.5px solid #2554E8;
+  left: -28px; /* Aadhi bahar aur aadhi man photo ke upar bilkul Figma jaisi */
+  bottom: 45px;
 }
 
 
@@ -542,7 +548,7 @@
   text-decoration: none;
 }
 /* =========================================
-   RESPONSIVE DESIGN (TABLET & MOBILE)
+   RESPONSIVE DESIGN (TABLET & MOBILE - 100% FIXED)
    ========================================= */
 
 /* 1. Tablet View (1024px aur us se choti screens) */
@@ -554,17 +560,31 @@
 
   .process-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columns upar, 2 neeche */
+    grid-template-columns: repeat(2, 1fr);
     gap: 35px;
   }
 
   .checkerboard-section,
   .next-projects {
-    grid-template-columns: 1fr; /* Ek ke neeche ek card */
+    grid-template-columns: 1fr;
   }
 
   .cb-white {
-    display: none; /* Choti screen par khali white dabbe hatane ke liye */
+    display: none;
+  }
+
+  /* E-ComMart Full Card Image ko bina kate aur bina double black background ke fit karna */
+  .card-ecommart-img {
+    height: auto !important;
+    padding: 0 !important;
+    background-color: transparent !important;
+  }
+
+  .card-ecommart-img img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
   }
 
   .footer-main {
@@ -572,43 +592,95 @@
   }
 
   .footer-right img {
-    width: 360px;
+    width: 380px;
+    height: auto;
   }
 }
 
-/* 2. Mobile View (768px aur us se choti screens) */
+/* 2. Mobile & Small Tablet View (768px se lekar 320px tak) */
 @media (max-width: 768px) {
-  /* Navbar & Hero */
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hero Section: Extra Khali Space Khatam + Text Center */
+  .hero {
+    height: auto !important;
+    min-height: auto !important;
+    padding: 0 0 30px 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
   .navbar {
-    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 16px !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  .logo {
+    width: 85px;
+    height: auto;
   }
 
   .nav-links {
-    gap: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px !important;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .btn-contact {
+    padding: 7px 14px !important;
+    font-size: 12px !important;
   }
 
   .hero-text {
-    padding: 40px 20px 10px 20px;
+    padding: 35px 16px 10px 16px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    text-align: center !important;
   }
 
   .hero-text h1 {
-    font-size: 36px;
+    font-size: 32px !important;
+    text-align: center !important;
+    margin: 0 auto !important;
   }
 
   /* Purple Phones Banner */
   .phones-showcase {
-    margin-top: 35px;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 20px 0 0 0 !important;
   }
 
   .phones-showcase img {
-    height: 280px;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
   }
 
   /* About Project Section */
   .about-project {
     flex-direction: column;
-    padding: 60px 20px;
-    gap: 40px;
+    padding: 50px 20px;
+    gap: 35px;
   }
 
   .about-left,
@@ -618,36 +690,46 @@
   }
 
   .info-block {
-    margin-bottom: 30px;
+    margin-bottom: 28px;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(3, 52px);
+    gap: 12px;
+  }
+
+  .tools-grid img {
+    width: 52px;
+    height: 52px;
   }
 
   /* Design Process Section */
   .design-process {
-    padding: 60px 20px;
+    padding: 50px 20px;
   }
 
   .design-process h2 {
     font-size: 26px;
-    margin-bottom: 40px;
+    margin-bottom: 35px;
   }
 
   .process-grid {
-    grid-template-columns: 1fr; /* Mobile par 1 column */
-    gap: 28px;
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
 
-  /* Research, Personas, Ideation, Wireframing, Visual Design */
+  /* Research, Personas, Ideation, Wireframing, Visual Design, Conclusion */
   .research-section,
   .wireframing-section,
   .prototyping-section,
   .visual-design-section,
   .conclusion-section {
-    padding: 55px 20px;
+    padding: 45px 20px;
   }
 
   .research-container h2,
   .conclusion-section h2 {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .research-cards {
@@ -662,70 +744,115 @@
   /* Checkerboard Blue & Purple Boxes */
   .cb-box {
     min-height: auto;
-    padding: 60px 24px;
+    padding: 50px 20px;
   }
 
   .cb-content h2 {
-    font-size: 24px;
+    font-size: 22px;
   }
 
-  /* Next Projects Cards */
-  .project-card {
-    height: 520px;
-    padding: 45px 24px 0 24px;
+  /* Health Link Card */
+  .card-health {
+    height: 460px;
+    padding: 40px 20px 0 20px;
   }
 
   .health-circle {
-    width: 340px;
+    width: 280px;
+    bottom: -30px;
   }
 
   .health-phone {
-    width: 270px;
+    width: 220px;
   }
 
-  /* Thank You & Footer */
+  /* E-ComMart Card: Koi Text Nahi Katega, Koi Extra Black Box Nahi */
+  .card-ecommart-img {
+    height: auto !important;
+    padding: 0 !important;
+    background-color: transparent !important;
+  }
+
+  .card-ecommart-img img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+  }
+
+  /* Thank You & Footer + Man Image Par Dono Pills */
   .thankyou-footer {
-    padding: 0 20px 35px 20px;
+    padding: 35px 20px 35px 20px;
   }
 
   .footer-main {
     flex-direction: column;
+    min-height: auto;
     gap: 40px;
-    margin-bottom: 50px;
+    margin-bottom: 45px;
   }
 
   .footer-left {
-    padding-top: 60px;
+    padding-top: 20px;
+    width: 100%;
+  }
+
+  .footer-top-text {
+    margin-bottom: 28px;
   }
 
   .footer-left h2 {
-    font-size: 36px;
-  }
-
-  .footer-left .sub-text {
-    margin-bottom: 30px;
+    font-size: 34px;
   }
 
   .footer-left .cta-text {
     font-size: 18px;
+    margin-bottom: 28px;
+  }
+  
+  .btn-touch {
+    width: 220px;
+    height: 50px;
+    font-size: 14px;
   }
 
   .footer-right {
-    padding-top: 0;
+    position: relative;
+    padding-top: 14px;
     width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
   }
 
   .footer-right img {
     width: 100%;
+    height: auto;
+    border-radius: 24px;
   }
 
+  /* Mobile par bhi Dono Rectangles / Pills Man Image ke Upar */
   .decor-pill {
-    display: none; /* Mobile par side overflow bachane ke liye */
+    display: block !important;
+    z-index: 5 !important;
+  }
+
+  .pill-top {
+    width: 85px;
+    height: 26px;
+    top: 0;
+    right: 0;
+  }
+
+  .pill-left-vertical {
+    width: 38px;
+    height: 125px;
+    left: -16px;
+    bottom: 30px;
   }
 
   .footer-bottom {
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
     text-align: center;
   }
 }
