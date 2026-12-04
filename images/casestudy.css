@@ -310,7 +310,7 @@
 /* Conclusion Section */
 .conclusion-section {
   width: 100%;
-  background-color: #FFF9F3; /* Figma ka exact FFF9F3 cream background */
+  background-color:#FFF9F3; /* Figma ka exact FFF9F3 cream background */
   padding: 95px 40px; /* Figma ke exact Y: 100 aur H: 419 ke mutabiq */
 }
 

@@ -2,18 +2,31 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-/* Section 1 with Light Blue Grid Background */
+/* Section 1 with Downloaded Backcover & Light Grid */
 .hero-section {
   width: 100%;
   min-height: 600px;
   background-color: #ffffff;
   background-image: 
-    linear-gradient(to right, rgba(43, 108, 246, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(43, 108, 246, 0.06) 1px, transparent 1px);
-  background-size: 65px 65px;
+    url('./images/images/backcovercasestudy-2.svg'),
+    linear-gradient(to right, rgba(43, 108, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 108, 246, 0.05) 1px, transparent 1px);
+  background-size: cover, 60px 60px, 60px 60px;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Container to align Logo and Heading together */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+  flex: 1;
   display: flex;
   flex-direction: column;
 }
@@ -21,9 +34,7 @@
 /* Navbar Styling */
 .navbar {
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 30px 40px;
+  padding: 40px 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -37,7 +48,7 @@
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 35px;
 }
 
 .nav-links a {
@@ -50,42 +61,468 @@
 .nav-links .contact-btn {
   background-color: #2563EB;
   color: #ffffff;
-  padding: 10px 26px;
+  padding: 10px 28px;
   border-radius: 50px;
   font-weight: 500;
-  transition: background-color 0.2s;
 }
 
-.nav-links .contact-btn:hover {
-  background-color: #1D4ED8;
-}
-
-/* Main Heading Styling */
+/* Main Heading Styling (Left Aligned under Logo) */
 .hero-content {
   flex: 1;
   display: flex;
-  justify-content: center;
   align-items: center;
-  text-align: center;
-  padding: 40px 20px 80px;
+  justify-content: flex-start;
+  padding-bottom: 60px;
 }
 
 .hero-content h1 {
-  font-size: 60px;
-  font-weight: 700;
+  font-size: 72px;
+  font-weight: 750;
   color: #111111;
-  line-height: 1.25;
+  line-height: 1.18;
+  letter-spacing: -1.5px;
+  text-align: left;
 }
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
   .navbar {
-    padding: 20px;
+    padding: 25px 0;
   }
   .nav-links {
     gap: 16px;
   }
   .hero-content h1 {
-    font-size: 36px;
+    font-size: 40px;
+    letter-spacing: -0.5px;
   }
+}
+/* =========================================
+   Section 2: Doctors App Showcase Banner
+   ========================================= */
+.app-showcase-section {
+  width: 100%;
+  height: 800px;
+  background-color: #6478FF;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.showcase-grid {
+  width: 1440px;
+  min-width: 1440px;
+  height: 800px;
+  position: relative;
+}
+
+.showcase-col {
+  position: absolute;
+  width: 304px;
+  height: 800px;
+  top: 0;
+}
+
+.showcase-col img {
+  position: absolute;
+  width: 304px;
+  height: auto;
+  display: block;
+  box-shadow: 0 20px 45px rgba(20, 35, 130, 0.18);
+}
+
+/* Column 1 (Left) */
+.col-1 {
+  left: 98px;
+}
+.col-1 img:nth-child(1) {
+  top: 0;
+  border-radius: 0 0 24px 24px;
+}
+.col-1 img:nth-child(2) {
+  bottom: 0;
+  border-radius: 24px 24px 0 0;
+}
+
+/* Column 2 (Center Left) */
+.col-2 {
+  left: 451px;
+}
+.col-2 img:nth-child(1) {
+  top: 98px;
+  border-radius: 24px;
+}
+
+/* Column 3 (Center Right) */
+.col-3 {
+  left: 805px;
+}
+.col-3 img:nth-child(1) {
+  top: -15px;
+  border-radius: 0 0 24px 24px;
+}
+.col-3 img:nth-child(2) {
+  bottom: 0;
+  border-radius: 24px 24px 0 0;
+}
+
+/* Column 4 (Right) */
+.col-4 {
+  left: 1159px;
+}
+.col-4 img:nth-child(1) {
+  top: -28px;
+  border-radius: 0 0 24px 24px;
+}
+.col-4 img:nth-child(2) {
+  bottom: -1px;
+  border-radius: 24px 24px 0 0;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 1440px) {
+  .app-showcase-section {
+    height: auto;
+    padding: 60px 20px;
+  }
+  .showcase-grid {
+    width: 100%;
+    min-width: unset;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    justify-items: center;
+  }
+  .showcase-col {
+    position: static;
+    width: 100%;
+    max-width: 304px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .showcase-col img {
+    position: static;
+    width: 100%;
+    border-radius: 24px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .showcase-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================================
+   Section 3: About Project Section
+   ========================================= */
+.about-project-section {
+  width: 100%;
+  height: 555px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+.about-container {
+  width: 1440px;
+  min-width: 1440px;
+  padding-top: 100px;
+  padding-left: 165px;
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
+}
+
+/* Left Column (Role, Client, Duration) */
+.project-meta {
+  width: 255px;
+  min-width: 255px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.meta-item h3,
+.detail-block h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.meta-item p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #4B5563;
+}
+
+/* Right Column (Overview & Challenge) */
+.project-details {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.detail-block p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #4B5563;
+  line-height: 1.85;
+}
+
+/* =========================================
+   Section 4: Staggered 2-Column Research Grid
+   ========================================= */
+.user-interviews-section {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
+.interviews-container {
+  width: 1440px;
+  min-width: 1440px;
+  padding-left: 122px;
+  padding-right: 122px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.research-col {
+  width: 570px;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+/* Right Column Staggered Offset */
+.research-offset {
+  margin-top: 228px;
+}
+
+.interview-block {
+  width: 570px;
+  display: flex;
+  flex-direction: column;
+}
+
+.interview-block h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2563EB;
+  margin-bottom: 20px;
+}
+
+.interview-points {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.interview-points p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #4B5563;
+  line-height: 1.75;
+}
+
+.interview-block img {
+  width: 570px;
+  height: 500px;
+  border-radius: 20px;
+  object-fit: cover;
+  display: block;
+}
+
+.interview-block img.bordered-img {
+  border: 1px solid #E5E7EB;
+}
+/* =========================================
+   Section 5: High-Fidelity Designs
+   ========================================= */
+.hifi-designs-section {
+  width: 100%;
+  height: 830px;
+  background-color: #FCFBFB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hifi-container {
+  width: 1184px;
+  min-width: 1184px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.hifi-container h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  text-align: left;
+}
+
+.hifi-container img {
+  width: 1184px;
+  height: 600px;
+  border-radius: 20px;
+  border: 1px solid #E5E7EB;
+  object-fit: cover;
+  display: block;
+}
+/* =========================================
+   Section 6: Implementation & Launch Banner
+   ========================================= */
+.implementation-section {
+  width: 100%;
+  height: 350px;
+  display: flex;
+}
+
+.implementation-wrapper {
+  width: 100%;
+  height: 350px;
+  display: flex;
+}
+
+.impl-box {
+  width: 50%;
+  height: 350px;
+  display: flex;
+  align-items: center;
+}
+
+.left-teal {
+  background-color: #2A779B;
+  justify-content: flex-end;
+  padding-right: 110px;
+}
+
+.right-teal {
+  background-color: #3B8C94;
+  justify-content: flex-start;
+  padding-left: 110px;
+}
+
+.impl-content {
+  width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: #ffffff;
+}
+
+.impl-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.impl-points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.impl-points p {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.65;
+}
+/* =========================================
+   Section 7: Results Section
+   ========================================= */
+.results-section {
+  width: 100%;
+  min-height: 530px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.results-container {
+  width: 1440px;
+  min-width: 1440px;
+  padding-top: 100px;
+  padding-left: 128px;
+  padding-right: 128px;
+}
+
+.results-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2563EB;
+  margin-bottom: 15px;
+}
+
+.results-subtitle {
+  font-size: 15px;
+  font-weight: 400;
+  color: #4B5563;
+  margin-bottom: 35px;
+}
+
+.results-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.results-col {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.left-col {
+  width: 570px;
+}
+
+.right-col {
+  width: 564px;
+}
+
+.result-item h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.result-item p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #4B5563;
+  line-height: 1.75;
+}
+.conclusion-section {
+  width: 100%;
+  background-color:#FFF9F3; /* Figma ka exact FFF9F3 cream background */
+  padding: 95px 40px; /* Figma ke exact Y: 100 aur H: 419 ke mutabiq */
+}
+
+.conclusion-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2554E8; /* Figma ka exact Primary Blue color */
+  margin-bottom: 15px; /* Figma ke exact Gap: 15 ke mutabiq */
+}
+
+.conclusion-section p {
+  margin-bottom: 0;
 }
