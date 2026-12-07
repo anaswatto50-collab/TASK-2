@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Main Frame 1258 - Full Width Background */
+.hero-section {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #F4F7FC;
+  background-image: url('images/images/backcovercasestudy-2.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 50px;
+}
+
+/* Navbar Frame 39 - Centered 1184px */
+.navbar {
+  max-width: 1184px;
+  width: 100%;
+  height: 52px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 32px;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1A1A1A;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links .contact-btn {
+  background-color: #2563EB;
+  color: #ffffff;
+  padding: 12px 26px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Heading Section - Exact Gap from Navbar */
+.hero-content {
+  max-width: 1184px;
+  width: 100%;
+  margin: 85px auto 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 88px;
+  font-weight: 700;
+  color: #0D0D0D;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+/* Section 2: Showcase Section (1440 x 800) */
+.showcase-section {
+  width: 100%;
+  height: 800px;
+  background: linear-gradient(180deg, #F3F5FA 0%, #ECEEF5 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.showcase-container {
+  width: 100%;
+  max-width: 1440px;
+  height: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.card {
+  position: absolute;
+  width: 720px;
+  height: auto;
+  pointer-events: none;
+}
+
+/* 1. Top Left: Shop by categories */
+.card-1 {
+  left: -180px;
+  top: -170px;
+}
+
+/* 2. Bottom Left: Drone card */
+.card-2 {
+  left: -260px;
+  top: 390px;
+}
+
+/* 3. Top Center: Half-cut card (jo pehle gayab tha) */
+.card-3 {
+  left: 390px;
+  top: -395px;
+}
+
+/* 4. Center Main: Beige Headphones */
+.card-4 {
+  left: 310px;
+  top: 75px;
+}
+
+/* 5. Top Right: Upto 60% off headphones */
+.card-5 {
+  left: 910px;
+  top: -270px;
+}
+
+/* 6. Bottom Right: Deal on gadgets */
+.card-6 {
+  left: 810px;
+  top: 290px;
+}
+
+/* 7. Bottom Center Edge */
+.card-7 {
+  left: 220px;
+  top: 635px;
+}

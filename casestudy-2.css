@@ -83,23 +83,6 @@
   letter-spacing: -1.5px;
   text-align: left;
 }
-
-/* Mobile Responsive */
-@media (max-width: 768px) {
-  .container {
-    padding: 0 24px;
-  }
-  .navbar {
-    padding: 25px 0;
-  }
-  .nav-links {
-    gap: 16px;
-  }
-  .hero-content h1 {
-    font-size: 40px;
-    letter-spacing: -0.5px;
-  }
-}
 /* =========================================
    Section 2: Doctors App Showcase Banner
    ========================================= */
@@ -183,42 +166,6 @@
   border-radius: 24px 24px 0 0;
 }
 
-/* Responsive Design for Smaller Screens */
-@media (max-width: 1440px) {
-  .app-showcase-section {
-    height: auto;
-    padding: 60px 20px;
-  }
-  .showcase-grid {
-    width: 100%;
-    min-width: unset;
-    height: auto;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-    justify-items: center;
-  }
-  .showcase-col {
-    position: static;
-    width: 100%;
-    max-width: 304px;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-  .showcase-col img {
-    position: static;
-    width: 100%;
-    border-radius: 24px !important;
-  }
-}
-
-@media (max-width: 768px) {
-  .showcase-grid {
-    grid-template-columns: 1fr;
-  }
-}
 /* =========================================
    Section 3: About Project Section
    ========================================= */
@@ -510,19 +457,893 @@
   color: #4B5563;
   line-height: 1.75;
 }
+/* =========================================
+   Section 8: Conclusion Section
+   ========================================= */
 .conclusion-section {
   width: 100%;
-  background-color:#FFF9F3; /* Figma ka exact FFF9F3 cream background */
-  padding: 95px 40px; /* Figma ke exact Y: 100 aur H: 419 ke mutabiq */
+  height: 380px;
+  background-color: #FFF9F3;
+  display: flex;
+  justify-content: center;
 }
 
-.conclusion-section h2 {
+.conclusion-container {
+  width: 1440px;
+  min-width: 1440px;
+  padding-top: 100px;
+  padding-left: 128px;
+  padding-right: 128px;
+}
+
+.conclusion-content {
+  width: 1184px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.conclusion-content h2 {
   font-size: 32px;
   font-weight: 700;
-  color: #2554E8; /* Figma ka exact Primary Blue color */
-  margin-bottom: 15px; /* Figma ke exact Gap: 15 ke mutabiq */
+  line-height: 40px;
+  color: #2563EB;
 }
 
-.conclusion-section p {
-  margin-bottom: 0;
+.conclusion-content p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #4B5563;
+  line-height: 1.75;
+}
+/* =========================================
+   Section 9: Next Case Studies (FreshToDoor & E-ComMart)
+   ========================================= */
+.next-projects-section {
+  width: 100%;
+  height: 600px;
+}
+
+.projects-row {
+  width: 100%;
+  height: 600px;
+  display: flex;
+}
+
+/* Left Card: FreshToDoor */
+.freshtodoor-box {
+  width: 50%;
+  height: 600px;
+  background-color: #120C38;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.freshtodoor-content {
+  width: 680px;
+  height: 600px;
+  padding: 50px 50px 0 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.freshtodoor-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  z-index: 5;
+}
+
+.freshtodoor-badge {
+  background-color: #F97316;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 50px;
+}
+
+.freshtodoor-text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.freshtodoor-text p {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.freshtodoor-images {
+  position: relative;
+  width: 100%;
+  height: 430px;
+}
+
+.freshtodoor-circle {
+  position: absolute;
+  width: 485px;
+  height: 485px;
+  bottom: -135px;
+  left: 30px;
+  z-index: 1;
+}
+
+.freshtodoor-phones {
+  position: absolute;
+  width: 390px;
+  height: auto;
+  bottom: -62px;
+  left: 65px;
+  z-index: 2;
+  display: block;
+}
+
+/* Right Card: E-ComMart */
+.ecommart-box {
+  width: 50%;
+  height: 600px;
+  background-color: #F3E6E2;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.ecommart-content {
+  width: 680px;
+  height: 600px;
+  padding: 50px 50px 0 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ecommart-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  z-index: 5;
+}
+
+.ecommart-badge {
+  background-color: #FDBA74;
+  color: #111827;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 50px;
+}
+
+.ecommart-text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.ecommart-text p {
+  font-size: 12px;
+  color: #4B5563;
+}
+
+.ecommart-images {
+  position: relative;
+  width: 100%;
+  height: 430px;
+}
+
+.ecommart-circle {
+  position: absolute;
+  width: 488px;
+  height: 488px;
+  bottom: -120px;
+  left: -10px;
+  z-index: 1;
+}
+
+.ecommart-headphones {
+  position: absolute;
+  width: 503px;
+  height: 480px;
+  object-fit: cover;
+  bottom: -60px;
+  left: 35px;
+  border-radius: 20px;
+  z-index: 2;
+  display: block;
+}
+/* =========================================
+   Section 10: Thank You & Footer
+   ========================================= */
+.thankyou-footer {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding-top: 100px;
+  padding-bottom: 50px;
+}
+
+.thankyou-container {
+  width: 1137px;
+  min-width: 1137px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 652px;
+}
+
+.thankyou-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.thankyou-text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.thankyou-text-box h2 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.thankyou-line-1 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  margin-bottom: 42px;
+}
+
+.thankyou-line-2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.6;
+  margin-bottom: 42px;
+}
+
+.thankyou-btn {
+  display: inline-block;
+  background-color: #2563EB;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 13px 28px;
+  border-radius: 50px;
+}
+
+/* Portrait Image + Decorative Pills Above Image */
+.thankyou-image-box {
+  position: relative;
+  width: 493px;
+  height: 523px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.thankyou-man-img {
+  width: 454px;
+  height: 506px;
+  border-radius: 30px;
+  object-fit: cover;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+.blue-vertical-pill {
+  position: absolute;
+  left: 0;
+  bottom: 48px;
+  width: 55px;
+  height: 178px;
+  border: 1px solid #2563EB;
+  border-radius: 30px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.gray-horizontal-pill {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 110px;
+  height: 34px;
+  border: 1px solid #9CA3AF;
+  border-radius: 30px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Bottom Links Bar */
+.footer-links-row {
+  width: 100%;
+  border-top: 1px solid #E5E7EB;
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left-links {
+  display: flex;
+  gap: 28px;
+}
+
+.footer-left-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #111827;
+}
+
+.footer-right-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-right-links a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+/* =========================================
+   RESPONSIVE DESIGN - PART 1 (1440px & 1024px)
+   ========================================= */
+
+/* 1. Laptops & Medium Screens (max-width: 1439px) */
+@media (max-width: 1439px) {
+  .container,
+  .about-container,
+  .interviews-container,
+  .hifi-container,
+  .results-container,
+  .conclusion-container,
+  .thankyou-container {
+    width: 100%;
+    min-width: unset;
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  .app-showcase-section {
+    height: auto;
+    padding: 60px 40px;
+  }
+  .showcase-grid {
+    width: 100%;
+    min-width: unset;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+  .showcase-col {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .showcase-col img {
+    position: static;
+    width: 100%;
+    border-radius: 20px !important;
+  }
+
+  .research-col,
+  .interview-block {
+    width: calc(50% - 25px);
+  }
+  .interview-block img {
+    width: 100%;
+    height: auto;
+  }
+
+  .hifi-designs-section {
+    height: auto;
+    padding: 80px 0;
+  }
+  .hifi-container img {
+    width: 100%;
+    height: auto;
+  }
+
+  .conclusion-section {
+    height: auto;
+    padding-bottom: 80px;
+  }
+  .conclusion-content {
+    width: 100%;
+  }
+
+  .freshtodoor-content,
+  .ecommart-content {
+    width: 100%;
+    padding: 40px 40px 0 40px;
+  }
+}
+
+/* 2. Small Laptops (1024px) */
+@media (max-width: 1024px) {
+  .container,
+  .about-container,
+  .interviews-container,
+  .hifi-container,
+  .results-container,
+  .conclusion-container,
+  .thankyou-container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 54px;
+  }
+
+  .showcase-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .about-project-section {
+    height: auto;
+    padding: 70px 0;
+  }
+  .about-container {
+    padding-top: 0;
+    gap: 50px;
+  }
+
+  .interviews-container {
+    align-items: stretch;
+    gap: 40px;
+  }
+  .research-offset {
+    margin-top: 0;
+  }
+  .research-col {
+    width: calc(50% - 20px);
+    gap: 60px;
+  }
+  .interview-block {
+    width: 100%;
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .left-teal,
+  .right-teal {
+    padding: 0 40px;
+  }
+  .impl-content {
+    width: 100%;
+  }
+
+  .results-section {
+    height: auto;
+    padding-bottom: 80px;
+  }
+  .results-container {
+    padding-top: 70px;
+  }
+  .left-col,
+  .right-col {
+    width: 50%;
+  }
+
+  .freshtodoor-content,
+  .ecommart-content {
+    padding: 45px 30px 0 35px;
+  }
+  .freshtodoor-circle {
+    width: 410px;
+    height: 410px;
+    bottom: -65px;
+    left: 10px;
+  }
+  .freshtodoor-phones {
+    width: 315px;
+    left: 45px;
+    bottom: -45px;
+  }
+  .ecommart-circle {
+    width: 410px;
+    height: 410px;
+    bottom: -75px;
+    left: -20px;
+  }
+  .ecommart-headphones {
+    width: 390px;
+    height: 365px;
+    left: 25px;
+    bottom: -45px;
+  }
+
+  .thankyou-row {
+    gap: 40px;
+  }
+  .thankyou-image-box {
+    width: 400px;
+    height: 440px;
+  }
+  .thankyou-man-img {
+    width: 370px;
+    height: 420px;
+  }
+}
+/* =========================================
+   RESPONSIVE DESIGN - PART 2 (768px, 425px, 375px, 320px & below)
+   ========================================= */
+
+/* 3. Tablets (768px) */
+@media (max-width: 768px) {
+  .container,
+  .about-container,
+  .interviews-container,
+  .hifi-container,
+  .results-container,
+  .conclusion-container,
+  .thankyou-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  p br {
+    content: " ";
+  }
+  p br::after {
+    content: " ";
+  }
+
+  .hero-section {
+    min-height: 420px;
+  }
+  .hero-content {
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 40px;
+  }
+  .hero-content h1 {
+    font-size: 40px;
+    text-align: center;
+    letter-spacing: -0.5px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    gap: 36px;
+  }
+  .project-meta {
+    width: 100%;
+    min-width: unset;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  /* Exact 1, 2, 3, 4, 5, 6, 7, 8 Sequence */
+  .interviews-container {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .research-col {
+    display: contents;
+  }
+  .interview-block {
+    width: 100%;
+  }
+  .research-col:first-child .interview-block:nth-child(1) { order: 1; }
+  .research-col:first-child .interview-block:nth-child(2) { order: 3; }
+  .research-col:first-child .interview-block:nth-child(3) { order: 5; }
+  .research-col:first-child .interview-block:nth-child(4) { order: 7; }
+  .research-col:last-child .interview-block:nth-child(1) { order: 2; }
+  .research-col:last-child .interview-block:nth-child(2) { order: 4; }
+  .research-col:last-child .interview-block:nth-child(3) { order: 6; }
+  .research-col:last-child .interview-block:nth-child(4) { order: 8; }
+
+  .implementation-section,
+  .implementation-wrapper {
+    height: auto;
+    flex-direction: column;
+  }
+  .impl-box {
+    width: 100%;
+    height: auto;
+    padding: 50px 24px;
+    justify-content: flex-start;
+  }
+
+  .results-grid {
+    flex-direction: column;
+    gap: 28px;
+  }
+  .left-col,
+  .right-col {
+    width: 100%;
+  }
+
+  .next-projects-section,
+  .projects-row {
+    height: auto;
+    flex-direction: column;
+  }
+  .freshtodoor-box,
+  .ecommart-box {
+    width: 100%;
+    height: 540px;
+    justify-content: center;
+  }
+  .freshtodoor-content,
+  .ecommart-content {
+    width: 100%;
+    max-width: 600px;
+    height: 540px;
+    padding: 40px 24px 0 24px;
+  }
+  .freshtodoor-images,
+  .ecommart-images {
+    height: 380px;
+  }
+  .freshtodoor-circle {
+    width: 420px;
+    height: 420px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -110px;
+  }
+  .freshtodoor-phones {
+    width: 340px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -50px;
+  }
+  .ecommart-circle {
+    width: 420px;
+    height: 420px;
+    left: 10%;
+    bottom: -100px;
+  }
+  .ecommart-headphones {
+    width: 440px;
+    height: 380px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -45px;
+  }
+
+  .thankyou-footer {
+    padding-top: 60px;
+  }
+  .thankyou-container {
+    min-height: auto;
+    gap: 50px;
+  }
+  .thankyou-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 50px;
+  }
+  .thankyou-image-box {
+    width: 100%;
+    max-width: 420px;
+    height: 440px;
+    align-self: center;
+  }
+  .thankyou-man-img {
+    width: 90%;
+    height: 420px;
+  }
+}
+
+/* 4. Large & Medium Mobiles (425px & 375px) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 20px 0;
+  }
+  .logo img {
+    height: 28px;
+  }
+  .nav-links {
+    gap: 14px;
+  }
+  .nav-links a {
+    font-size: 13px;
+  }
+  .nav-links .contact-btn {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  .hero-section {
+    min-height: 350px;
+  }
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .app-showcase-section {
+    padding: 40px 20px;
+  }
+  .showcase-grid {
+    grid-template-columns: 1fr;
+    max-width: 310px;
+  }
+
+  .project-meta {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .interview-block h2,
+  .hifi-container h2,
+  .results-container h2,
+  .conclusion-content h2 {
+    font-size: 22px;
+  }
+
+  .freshtodoor-box,
+  .ecommart-box,
+  .freshtodoor-content,
+  .ecommart-content {
+    height: 460px;
+  }
+  .freshtodoor-images,
+  .ecommart-images {
+    height: 310px;
+  }
+  .freshtodoor-circle {
+    width: 330px;
+    height: 330px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -70px;
+  }
+  .freshtodoor-phones {
+    width: 270px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -40px;
+  }
+  .ecommart-circle {
+    width: 330px;
+    height: 330px;
+    left: -15px;
+    transform: none;
+    bottom: -60px;
+  }
+  .ecommart-headphones {
+    width: 315px;
+    height: 295px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -35px;
+  }
+
+  .thankyou-text-box h2 {
+    font-size: 36px;
+  }
+  .thankyou-image-box {
+    height: 370px;
+  }
+  .thankyou-man-img {
+    height: 350px;
+    border-radius: 20px;
+  }
+  .blue-vertical-pill {
+    width: 42px;
+    height: 130px;
+    bottom: 30px;
+  }
+  .gray-horizontal-pill {
+    width: 85px;
+    height: 26px;
+  }
+
+  .footer-links-row {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
+
+/* 5. Small Mobiles (320px & below) */
+@media (max-width: 350px) {
+  .container,
+  .about-container,
+  .interviews-container,
+  .hifi-container,
+  .results-container,
+  .conclusion-container,
+  .thankyou-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  .freshtodoor-box,
+  .ecommart-box,
+  .freshtodoor-content,
+  .ecommart-content {
+    height: 410px;
+  }
+  .freshtodoor-images,
+  .ecommart-images {
+    height: 260px;
+  }
+  .freshtodoor-circle {
+    width: 260px;
+    height: 260px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -60px;
+  }
+  .freshtodoor-phones {
+    width: 225px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -32px;
+  }
+  .ecommart-circle {
+    width: 260px;
+    height: 260px;
+    left: -15px;
+    transform: none;
+    bottom: -55px;
+  }
+  .ecommart-headphones {
+    width: 265px;
+    height: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -28px;
+  }
+
+  .thankyou-text-box h2 {
+    font-size: 30px;
+  }
+  .thankyou-line-2 {
+    font-size: 15px;
+  }
+  .thankyou-image-box {
+    height: 310px;
+  }
+  .thankyou-man-img {
+    height: 290px;
+  }
+  .footer-left-links,
+  .footer-right-links {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
 }
