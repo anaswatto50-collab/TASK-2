@@ -1,136 +1,261 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* Main Frame 1258 - Full Width Background */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #0B0D17;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   SECTION 1: HERO SECTION (Full Screen Width)
+   ========================================= */
 .hero-section {
-  width: 100%;
-  min-height: 100vh;
-  background-color: #F4F7FC;
-  background-image: url('images/images/backcovercasestudy-2.svg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  padding-top: 50px;
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-color: #F4F6F9;
+    overflow: hidden;
 }
 
-/* Navbar Frame 39 - Centered 1184px */
+.hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1440px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+/* Navbar (X: 128, Y: 50, W: 1184, H: 52) */
 .navbar {
-  max-width: 1184px;
-  width: 100%;
-  height: 52px;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    position: absolute;
+    top: 50px;
+    left: 128px;
+    width: 1184px;
+    height: 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .logo img {
-  height: 32px;
-  display: block;
+    height: 36px;
+    width: auto;
+    display: block;
 }
 
 .nav-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 
-.nav-links a {
-  text-decoration: none;
-  color: #1A1A1A;
-  font-size: 15px;
-  font-weight: 500;
+.nav-item {
+    text-decoration: none;
+    color: #0B0D17;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.2s ease;
 }
 
-.nav-links .contact-btn {
-  background-color: #2563EB;
-  color: #ffffff;
-  padding: 12px 26px;
-  border-radius: 50px;
-  font-size: 14px;
-  font-weight: 600;
+.nav-item:hover {
+    color: #2563EB;
 }
 
-/* Heading Section - Exact Gap from Navbar */
+.btn-contact {
+    text-decoration: none;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 32px;
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+}
+
+.btn-contact:hover {
+    background-color: #1D4ED8;
+}
+
+/* Main Heading (X: 128, Y: 166, W: 1199, Font: 96px Bold) */
 .hero-content {
-  max-width: 1184px;
-  width: 100%;
-  margin: 85px auto 0 auto;
+    position: absolute;
+    top: 166px;
+    left: 128px;
+    width: 1199px;
 }
 
-.hero-content h1 {
-  font-size: 88px;
-  font-weight: 700;
-  color: #0D0D0D;
-  line-height: 1.25;
-  letter-spacing: -1.5px;
-}
-/* Section 2: Showcase Section (1440 x 800) */
-.showcase-section {
-  width: 100%;
-  height: 800px;
-  background: linear-gradient(180deg, #F3F5FA 0%, #ECEEF5 100%);
-  position: relative;
-  overflow: hidden;
+.hero-title {
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    color: #0B0D17;
 }
 
-.showcase-container {
-  width: 100%;
-  max-width: 1440px;
-  height: 800px;
-  margin: 0 auto;
-  position: relative;
+/* =========================================
+   SECTION 2: MOCKUP BANNER (Full Screen & Zero Crop)
+   ========================================= */
+.mockup-section {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background-color: #EFECE9;
 }
 
-.card {
-  position: absolute;
-  width: 720px;
-  height: auto;
-  pointer-events: none;
+.mockup-banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
-/* 1. Top Left: Shop by categories */
-.card-1 {
-  left: -180px;
-  top: -170px;
+/* =========================================
+   SECTION 3: ABOUT PROJECT (Updated Colors)
+   ========================================= */
+.about-project-section {
+    width: 100%;
+    background-color: #FFFFFF;
 }
 
-/* 2. Bottom Left: Drone card */
-.card-2 {
-  left: -260px;
-  top: 390px;
+.about-project-container {
+    max-width: 1440px;
+    width: 100%;
+    min-height: 555px;
+    margin: 0 auto;
+    padding-top: 100px;
+    padding-left: 165px;
+    padding-right: 192px;
+    padding-bottom: 153px;
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;
 }
 
-/* 3. Top Center: Half-cut card (jo pehle gayab tha) */
-.card-3 {
-  left: 390px;
-  top: -395px;
+.project-meta {
+    width: 255px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
 }
 
-/* 4. Center Main: Beige Headphones */
-.card-4 {
-  left: 310px;
-  top: 75px;
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
-/* 5. Top Right: Upto 60% off headphones */
-.card-5 {
-  left: 910px;
-  top: -270px;
+.meta-label {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #0B0D17; /* Dark Heading */
 }
 
-/* 6. Bottom Right: Deal on gadgets */
-.card-6 {
-  left: 810px;
-  top: 290px;
+.meta-value {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #5C6470; /* Figma Muted Grey Text */
 }
 
-/* 7. Bottom Center Edge */
-.card-7 {
-  left: 220px;
-  top: 635px;
+.project-overview {
+    width: 728px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.overview-text {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.75;
+    color: #5C6470; /* Figma Muted Grey Text */
+}
+/* =========================================
+   SECTION 4: RESEARCH & ANALYSIS (1 & 2)
+   ========================================= */
+.research-section {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+.research-container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 30px;      /* Y: 1985 - 1955 = 30px */
+    padding-left: 122px;    /* X: 122px */
+    padding-right: 95px;    /* 1440 - (775 + 570) = 95px */
+    padding-bottom: 60px;
+    display: flex;
+    align-items: flex-start;
+    gap: 83px;              /* 775 - (122 + 570) = 83px */
+}
+
+.research-card {
+    width: 570px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;              /* Text aur Image ke darmiyan exact 30px gap */
+}
+
+/* Right Column Staggered Offset (Y: 2191 - 1985 = 206px) */
+.right-card {
+    margin-top: 206px;
+}
+
+.research-text-group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;              /* Heading aur List ke darmiyan exact 16px gap */
+}
+
+/* H4 - 25/40 */
+.research-heading {
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #2563EB;
+}
+
+/* Paragraph - 18/35 */
+.research-list p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 35px;
+    color: #5C6470;
+}
+
+/* Image: 570 x 500, Radius 20px */
+.research-img {
+    width: 570px;
+    height: 500px;
+    border-radius: 20px;
+    object-fit: cover;
+    display: block;
+}
+/* White Card Border (Figma Stroke: 1px solid Secondary) */
+.bordered-card {
+    border: 1px solid #E2E8F0;
 }

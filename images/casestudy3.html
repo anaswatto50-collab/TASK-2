@@ -1,47 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Marketplace Website Redesign</title>
-  <link rel="stylesheet" href="casestudy3.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study 3 - Marketplace Website Redesign</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="casestudy3.css">
 </head>
 <body>
 
-  <!-- Section 1: Hero & Navbar (Frame 1258) -->
-  <header class="hero-section">
-    
-    <!-- Navbar (Frame 39) -->
-    <nav class="navbar">
-      <a href="#" class="logo">
-        <img src="images/images/Brittany.svg" alt="Brittany Logo">
-      </a>
+    <!-- =========================================
+         SECTION 1: HERO SECTION (Frame 1258)
+         ========================================= -->
+    <header class="hero-section">
+        
+        <!-- Background Diagonal Lines Image -->
+        <img src="./images/covercasestudy-3.png" alt="Background Cover" class="hero-bg-image">
 
-      <div class="nav-links">
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#" class="contact-btn">Contact</a>
-      </div>
-    </nav>
+        <!-- Navbar & Heading Container -->
+        <div class="hero-container">
+            
+            <!-- Navbar -->
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="./images/Brittany.svg" alt="Brittany Logo">
+                </a>
 
-    <!-- Main Heading -->
-    <div class="hero-content">
-      <h1>Marketplace<br>Website Redesign</h1>
-    </div>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="about.html" class="nav-item">About</a>
+                    <a href="#contact" class="btn-contact">Contact</a>
+                </div>
+            </nav>
 
-  </header>
-  <!-- Section 2: Tilted Mockup Showcase -->
-  <section class="showcase-section">
-    <div class="showcase-container">
-      <img src="images/images/card-categories.png" alt="Shop by categories" class="card card-1">
-      <img src="images/images/card-drone.png" alt="Electronics goods drone" class="card card-2">
-      <img src="images/images/card-top-center.png" alt="Top center card" class="card card-3">
-      <img src="images/images/card-headphones.png" alt="The smarter way to listing music" class="card card-4">
-      <img src="images/images/card-gadgets.png" alt="Electronics goods headphones" class="card card-5">
-      <img src="images/images/card-bottom-center.png" alt="Deal on gadgets" class="card card-6">
-      <img src="images/images/card-top-right.png" alt="Bottom edge card" class="card card-7">
-    </div>
-  </section>
+            <!-- Hero Heading -->
+            <div class="hero-content">
+                <h1 class="hero-title">Marketplace<br>Website Redesign</h1>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- =========================================
+         SECTION 2: MOCKUP SHOWCASE BANNER (Section 4)
+         ========================================= -->
+    <section class="mockup-section">
+        <img src="./images/casestudy3-mockup.png" alt="Marketplace Website Mockup Showcase" class="mockup-banner-img">
+    </section>
+
+    <!-- =========================================
+         SECTION 3: ABOUT PROJECT (Frame: about project)
+         ========================================= -->
+    <section class="about-project-section">
+        <div class="about-project-container">
+            
+            <!-- Left Column (Frame 1978: X=165, Y=100, W=255, H=302, Gap=50) -->
+            <div class="project-meta">
+                <div class="meta-item">
+                    <h4 class="meta-label">Role</h4>
+                    <p class="meta-value">UX/UI Designer</p>
+                </div>
+
+                <div class="meta-item">
+                    <h4 class="meta-label">Client</h4>
+                    <p class="meta-value">E-ComMart</p>
+                </div>
+
+                <div class="meta-item">
+                    <h4 class="meta-label">Duration</h4>
+                    <p class="meta-value">6 months</p>
+                </div>
+            </div>
+
+            <!-- Right Column (Frame 1979: X=520, Y=100, W=728, H=171, Gap=15) -->
+            <div class="project-overview">
+                <h4 class="meta-label">Overview</h4>
+                <p class="overview-text">
+                    E-ComMart, a fast-growing online marketplace specializing in electronics and gadgets, approached our design team to overhaul their website. The primary objectives were to enhance the user experience, boost conversion rates, and revamp the platform's aesthetics to maintain a competitive edge in the e-commerce sector.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <!-- =========================================
+         SECTION 4: RESEARCH & ANALYSIS (1 & 2)
+         ========================================= -->
+    <section class="research-section">
+        <div class="research-container">
+            
+            <!-- Left Column: 1. User Interviews and Surveys (X=122, Y=1985, W=570) -->
+            <div class="research-card left-card">
+                <div class="research-text-group">
+                    <h3 class="research-heading">1. User Interviews and Surveys</h3>
+                    <div class="research-list">
+                        <p>- Conducted in-depth interviews and distributed surveys to existing users.</p>
+                        <p>- Discovered that users were frustrated by slow-loading product pages and found the search feature unintuitive.</p>
+                    </div>
+                </div>
+                <img src="./images/User Persona.png" alt="User Interviews and Surveys" class="research-img">
+            </div>
+
+            <!-- Right Column: 2. Competitive Analysis (X=775, Y=2191, W=570) -->
+            <div class="research-card right-card">
+                <div class="research-text-group">
+                    <h3 class="research-heading">2. Competitive Analysis</h3>
+                    <div class="research-list">
+                        <p>- Analyzed key competitors such as Amazon and eBay to pinpoint successful features.</p>
+                        <p>- Observed that efficient product filtering and personalized recommendations were essential for e-commerce success.</p>
+                    </div>
+                </div>
+                <img src="./images/user-interviews.png" alt="Competitive Analysis" class="research-img">
+            </div>
+
+        </div>
+    </section>
+    <!-- =========================================
+         SECTION 5: PERSONA & USER FLOWS (3 & 4)
+         ========================================= -->
+    <section class="research-section">
+        <div class="research-container">
+            
+            <!-- Left Column: 3. Persona Development (X=122, W=570) -->
+            <div class="research-card left-card">
+                <div class="research-text-group">
+                    <h3 class="research-heading">3. Persona Development</h3>
+                    <div class="research-list">
+                        <p>- Crafted detailed personas, including "Tech-Savvy Sam" and "Budget-Conscious Bella," to represent our target audience.</p>
+                        <p>- Outlined their demographics, online behaviors, and shopping motivations.</p>
+                    </div>
+                </div>
+                <img src="./images/persona-development.png" alt="Persona Development" class="research-img bordered-card">
+            </div>
+
+            <!-- Right Column: 4. User Flows (X=775, W=570, Staggered +206px) -->
+            <div class="research-card right-card">
+                <div class="research-text-group">
+                    <h3 class="research-heading">4. User Flows</h3>
+                    <div class="research-list">
+                        <p>- Mapped out existing user flows, from product discovery to checkout, identifying bottlenecks.</p>
+                        <p>- Designed optimized user flows, simplifying the path from product search to purchase confirmation.</p>
+                    </div>
+                </div>
+                <img src="./images/user-flows.png" alt="User Flows" class="research-img bordered-card">
+            </div>
+
+        </div>
+    </section>
 
 </body>
 </html>
