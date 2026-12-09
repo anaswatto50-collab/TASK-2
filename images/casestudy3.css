@@ -193,69 +193,684 @@ body {
     color: #5C6470; /* Figma Muted Grey Text */
 }
 /* =========================================
-   SECTION 4: RESEARCH & ANALYSIS (1 & 2)
+   SECTION 4: DESIGN PROCESS (1 TO 8)
    ========================================= */
-.research-section {
+.cs-process-section {
     width: 100%;
     background-color: #FFFFFF;
 }
 
-.research-container {
+.cs-process-container {
     max-width: 1440px;
     width: 100%;
     margin: 0 auto;
-    padding-top: 30px;      /* Y: 1985 - 1955 = 30px */
-    padding-left: 122px;    /* X: 122px */
-    padding-right: 95px;    /* 1440 - (775 + 570) = 95px */
-    padding-bottom: 60px;
+    padding-left: 122px;
+    padding-right: 95px;
+    padding-bottom: 120px;
     display: flex;
+    justify-content: space-between;
     align-items: flex-start;
-    gap: 83px;              /* 775 - (122 + 570) = 83px */
 }
 
-.research-card {
+/* Both Columns (Width: 570px each) */
+.cs-column {
     width: 570px;
     display: flex;
     flex-direction: column;
-    gap: 30px;              /* Text aur Image ke darmiyan exact 30px gap */
 }
 
-/* Right Column Staggered Offset (Y: 2191 - 1985 = 206px) */
-.right-card {
-    margin-top: 206px;
+/* Left Column: Cards 1, 3, 5, 7 (Exact 100px vertical gap between cards) */
+.cs-left-column {
+    gap: 100px;
 }
 
-.research-text-group {
+/* Right Column: Cards 2, 4, 6, 8 (Starts 226px lower than Left Column: Y=2191 vs Y=1965) */
+.cs-right-column {
+    margin-top: 226px;
+}
+
+/* Individual Process Card (W: 570px, Text-to-Image Gap: 30px) */
+.cs-process-card {
+    width: 570px;
     display: flex;
     flex-direction: column;
-    gap: 16px;              /* Heading aur List ke darmiyan exact 16px gap */
+    gap: 30px;
 }
 
-/* H4 - 25/40 */
-.research-heading {
+/* Exact Figma Vertical Spacing & X-Offsets in Right Column */
+.card-4 {
+    margin-top: 139px; /* Y=3056 - (2191 + 726) = 139px */
+    margin-left: 11px; /* X=786 vs X=775 = 11px */
+}
+
+.card-6 {
+    margin-top: 96px;  /* Y=3878 - (3056 + 726) = 96px */
+}
+
+.card-8 {
+    margin-top: 65px;  /* Y=4669 - (3878 + 726) = 65px */
+}
+
+/* Text Content Wrapper (Heading-to-List Gap: 16px) */
+.cs-text-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cs-text-content h2 {
     font-size: 25px;
     font-weight: 700;
     line-height: 40px;
     color: #2563EB;
+    margin: 0;
 }
 
-/* Paragraph - 18/35 */
-.research-list p {
+.cs-text-content ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cs-text-content li {
     font-size: 18px;
     font-weight: 400;
     line-height: 35px;
     color: #5C6470;
+    position: relative;
+    padding-left: 16px;
 }
 
-/* Image: 570 x 500, Radius 20px */
-.research-img {
+.cs-text-content li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
+    color: #5C6470;
+}
+
+/* Image Container (W: 570px, H: 500px, Border Radius: 20px) */
+.cs-image-wrapper {
     width: 570px;
     height: 500px;
     border-radius: 20px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+}
+
+.cs-image-wrapper img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     display: block;
+    border: none;
 }
-/* White Card Border (Figma Stroke: 1px solid Secondary) */
-.bordered-card {
-    border: 1px solid #E2E8F0;
+/* =========================================
+   SECTION 5: IMPLEMENTATION, RESULTS & CONCLUSION
+   ========================================= */
+.cs-outcome-section {
+    width: 100%;
+}
+
+/* --- BOX 1: Top Split Banner (H: 350px) --- */
+.outcome-top-banner {
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+}
+
+.outcome-banner-left {
+    width: 48.61%; /* 700px / 1440px */
+    background-color: #84736E;
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 60.5px;
+    padding-bottom: 59.5px;
+    padding-right: 125px; /* 700 - (125 + 450) = 125px */
+    padding-left: 24px;
+}
+
+.outcome-banner-right {
+    width: 51.39%; /* 740px / 1440px */
+    background-color: #666666;
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 60.5px;
+    padding-bottom: 59.5px;
+    padding-left: 145px; /* Exact X: 145 from screenshot */
+    padding-right: 24px;
+}
+
+.outcome-banner-content {
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.outcome-banner-content h3 {
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.outcome-banner-content ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.outcome-banner-content li {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 35px;
+    color: rgba(255, 255, 255, 0.9);
+    position: relative;
+    padding-left: 14px;
+}
+
+.outcome-banner-content li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* --- BOX 2: Results (W: 1440px, H: 530px, BG: #FFFFFF) --- */
+.outcome-results-box {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+.outcome-results-container {
+    max-width: 1440px;
+    width: 100%;
+    min-height: 530px;
+    margin: 0 auto;
+    padding-top: 100px;
+    padding-left: 128px;
+    padding-right: 128px;
+    padding-bottom: 65px;
+}
+
+.outcome-heading {
+    font-size: 32px; /* Figma H3: 32/40 */
+    font-weight: 700;
+    line-height: 40px;
+    color: #2563EB;
+    margin-bottom: 15px;
+}
+
+.outcome-subtitle {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 35px;
+    color: #5C6470;
+    margin-bottom: 15px;
+}
+
+.results-grid {
+    width: 1184px;
+    display: grid;
+    grid-template-columns: 570px 581px;
+    column-gap: 50px; /* X: 748 - (128 + 570) = 50px */
+    row-gap: 15px;    /* Y: 325 - (205 + 105) = 15px */
+}
+
+.result-item h4 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 35px;
+    color: #0B0D17;
+    margin: 0;
+}
+
+.result-item p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 35px;
+    color: #5C6470;
+    margin: 0;
+}
+
+/* --- BOX 3: Conclusion (W: 1440px, H: 380px, BG: #FFF2EE) --- */
+.outcome-conclusion-box {
+    width: 100%;
+    background-color: #FFF2EE;
+}
+
+.outcome-conclusion-container {
+    max-width: 1440px;
+    width: 100%;
+    min-height: 380px;
+    margin: 0 auto;
+    padding-top: 93px;
+    padding-left: 128px;
+    padding-right: 128px;
+    padding-bottom: 92px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.outcome-conclusion-container .outcome-heading {
+    margin-bottom: 0;
+}
+
+.outcome-conclusion-text {
+    width: 1184px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 35px;
+    color: #5C6470;
+    margin: 0;
+}
+/* =========================================
+   SECTION 6: MORE PROJECTS, CTA & FOOTER
+   ========================================= */
+.cs-bottom-section {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+/* --- PART 1: Project Showcase Grid (W: 1440px, H: 600px) --- */
+.more-projects-grid {
+    width: 100%;
+    height: 600px;
+    display: flex;
+    overflow: hidden;
+}
+
+.project-showcase-card {
+    position: relative;
+    width: 50%;
+    height: 600px;
+    text-decoration: none;
+    overflow: hidden;
+    display: block;
+}
+
+.card-freshtodoor {
+    background-color: #160A3A;
+}
+
+.card-healthlink {
+    background-color: #2541F4;
+}
+
+/* Top-left Text inside Showcase Cards */
+.card-header-text {
+    position: absolute;
+    top: 72px;
+    left: 115px;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-header-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.card-header-text p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0;
+}
+
+/* FreshToDoor Mockup Positioning (Exact Figma Frame: X=119, Y=179.5, W=485, H=485) */
+.stage-freshtodoor {
+    position: absolute;
+    left: 119px;
+    top: 179.5px;
+    width: 485px;
+    height: 485px;
+}
+
+.circle-freshtodoor {
+    position: absolute;
+    left: -7.38px;
+    top: 72.75px;
+    width: 485px;
+    height: auto;
+    z-index: 1;
+}
+
+.phones-freshtodoor {
+    position: absolute;
+    left: 50.49px;
+    top: 3.31px;
+    width: 383.2px;
+    height: auto;
+    z-index: 2;
+}
+
+/* Health Link Mockup Positioning */
+.stage-healthlink {
+    position: absolute;
+    left: 115px;
+    top: 178px;
+    width: 457px;
+    height: 422px;
+}
+
+.circle-healthlink {
+    position: absolute;
+    left: 0;
+    top: 85.8px;
+    width: 457px;
+    height: auto;
+    z-index: 1;
+}
+
+.phones-healthlink {
+    position: absolute;
+    left: 48.91px;
+    bottom: 0;
+    width: 355px;
+    height: auto;
+    z-index: 2;
+}
+
+
+/* --- PART 2: Thank You CTA & Footer Wrapper --- */
+.cta-footer-wrapper {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 100px;
+    padding-left: 128px;
+    padding-right: 175px;
+    padding-bottom: 45px;
+}
+
+/* Thank You CTA Block */
+.thank-you-cta {
+    position: relative;
+    width: 1137px;
+    height: 523px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.cta-left-content {
+    padding-top: 86px;
+    max-width: 520px;
+}
+
+.cta-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0B0D17;
+    margin-bottom: 12px;
+}
+
+.cta-subtext {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #5C6470;
+    margin-bottom: 44px;
+}
+
+.cta-invite {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #0B0D17;
+    margin-bottom: 36px;
+}
+
+.btn-get-in-touch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 15px 34px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn-get-in-touch:hover {
+    background-color: #1D4ED8;
+}
+
+/* Right Portrait & Decorative Outlined Pills */
+.cta-right-visual {
+    position: relative;
+    width: 493px;
+    height: 523px;
+}
+
+/* Portrait Photo */
+.cta-portrait-img {
+    position: absolute;
+    left: 39px;
+    top: 17px;
+    width: 454px;
+    height: 506px;
+    object-fit: cover;
+    border-radius: 30px;
+    z-index: 1;
+}
+
+/* Left Vertical Outlined Pill (Image ke upar overlap) */
+.decor-pill-left {
+    position: absolute;
+    left: 12px;
+    top: 297px;
+    width: 55px;
+    height: 178px;
+    border: 1.5px solid #2563EB;
+    border-radius: 30px;
+    pointer-events: none;
+    z-index: 3;
+}
+
+/* Top-Right Horizontal Outlined Pill (#C27CFA, Image ke upar overlap) */
+.decor-pill-top {
+    position: absolute;
+    right: 22px;
+    top: 0;
+    width: 110px;
+    height: 34px;
+    border: 1.5px solid #C27CFA;
+    border-radius: 30px;
+    pointer-events: none;
+    z-index: 3;
+}
+
+/* --- Footer Bar (Left aligned links only) --- */
+.cs-footer {
+    width: 1184px;
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid #E5E7EB;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-links a {
+    font-size: 13px;
+    font-weight: 400;
+    color: #9CA3AF;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #0B0D17;
+}
+/* =========================================
+   RESPONSIVE DESIGN - PART 1 (1280px & 1024px)
+   ========================================= */
+
+@media (max-width: 1280px) {
+    .navbar, .hero-content {
+        left: 60px;
+        width: calc(100% - 120px);
+    }
+    .hero-title { font-size: 76px; }
+    .about-project-container { padding: 80px 60px 100px; gap: 60px; }
+    .project-overview { width: auto; flex: 1; }
+    .cs-process-container { padding: 0 60px 100px; gap: 40px; }
+    .cs-column, .cs-process-card, .cs-image-wrapper { width: 100%; }
+    .cs-column { flex: 1; }
+    .cs-image-wrapper, .cs-image-wrapper img { height: auto; }
+    .card-4 { margin-left: 0; }
+    .outcome-banner-left { padding-left: 60px; padding-right: 40px; }
+    .outcome-banner-right { padding-left: 40px; padding-right: 60px; }
+    .outcome-banner-content { width: 100%; max-width: 450px; }
+    .outcome-results-container, .outcome-conclusion-container { padding-left: 60px; padding-right: 60px; }
+    .results-grid { width: 100%; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+    .outcome-conclusion-text { width: 100%; }
+    .card-header-text { left: 50px; }
+    .cta-footer-wrapper { padding-left: 60px; padding-right: 60px; }
+    .thank-you-cta, .cs-footer { width: 100%; }
+}
+
+@media (max-width: 1024px) {
+    .hero-section { height: 500px; }
+    .navbar { top: 36px; left: 40px; width: calc(100% - 80px); }
+    .hero-content { top: 150px; left: 40px; width: calc(100% - 80px); }
+    .hero-title { font-size: 64px; }
+    .about-project-container { padding: 70px 40px 90px; gap: 48px; min-height: auto; }
+    .project-meta { width: 210px; gap: 32px; }
+    .cs-process-container { padding: 0 40px 90px; gap: 32px; }
+    .cs-right-column { margin-top: 140px; }
+    .cs-left-column { gap: 70px; }
+    .card-4 { margin-top: 90px; margin-left: 0; }
+    .card-6 { margin-top: 70px; }
+    .card-8 { margin-top: 55px; }
+    .more-projects-grid, .project-showcase-card { height: 520px; }
+    .card-header-text { top: 48px; left: 40px; }
+    .stage-freshtodoor, .stage-healthlink { left: 50%; transform: translateX(-50%); top: auto; bottom: 0; width: 390px; height: 365px; }
+    .circle-freshtodoor { left: 50%; transform: translateX(-50%); top: auto; bottom: -55px; width: 380px; height: auto; }
+    .phones-freshtodoor { left: 50%; transform: translateX(-50%); top: auto; bottom: -20px; width: 305px; height: auto; }
+    .circle-healthlink { left: 50%; transform: translateX(-50%); top: auto; bottom: 0; width: 370px; height: auto; }
+    .phones-healthlink { left: 50%; transform: translateX(-50%); top: auto; bottom: 0; width: 285px; height: auto; }
+    .cta-footer-wrapper { padding: 70px 40px 40px; }
+    .thank-you-cta { height: auto; align-items: center; gap: 32px; }
+    .cta-left-content { padding-top: 0; flex: 1; }
+    .cta-right-visual { width: 380px; height: 410px; flex-shrink: 0; }
+    .cta-portrait-img { left: 26px; top: 14px; width: 350px; height: 390px; }
+    .decor-pill-left { left: 4px; top: 225px; width: 44px; height: 140px; }
+    .decor-pill-top { right: 16px; top: 0; width: 90px; height: 28px; }
+}
+/* =========================================
+   RESPONSIVE DESIGN - PART 2 (768px, 425px, 375px)
+   ========================================= */
+
+@media (max-width: 768px) {
+    .hero-section { height: auto; min-height: 420px; padding: 28px 24px 72px; display: flex; flex-direction: column; align-items: center; }
+    .hero-container { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .navbar { position: static; width: 100%; height: auto; flex-direction: column; gap: 20px; margin-bottom: 48px; }
+    .nav-links { gap: 24px; }
+    .hero-content { position: static; width: 100%; display: flex; justify-content: center; }
+    .hero-title { font-size: 46px; letter-spacing: -1px; text-align: center; }
+    .about-project-container { flex-direction: column; padding: 56px 24px 64px; gap: 36px; }
+    .project-meta { width: 100%; flex-direction: row; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+    .meta-item { min-width: 130px; gap: 6px; }
+    .project-overview { width: 100%; }
+    .cs-process-section { display: flex; flex-direction: column; padding-bottom: 24px; }
+    .cs-process-container, .cs-column { display: contents; }
+    .cs-process-card { width: calc(100% - 48px); margin: 0 auto 56px auto !important; gap: 20px; }
+    .cs-left-column .cs-process-card:nth-child(1) { order: 1; }
+    .cs-right-column .cs-process-card:nth-child(1) { order: 2; }
+    .cs-left-column .cs-process-card:nth-child(2) { order: 3; }
+    .cs-right-column .cs-process-card:nth-child(2) { order: 4; }
+    .cs-left-column .cs-process-card:nth-child(3) { order: 5; }
+    .cs-right-column .cs-process-card:nth-child(3) { order: 6; }
+    .cs-left-column .cs-process-card:nth-child(4) { order: 7; }
+    .cs-right-column .cs-process-card:nth-child(4) { order: 8; }
+    .cs-text-content h2 { font-size: 22px; line-height: 32px; }
+    .cs-text-content li { font-size: 16px; line-height: 28px; }
+    .outcome-top-banner { flex-direction: column; min-height: auto; }
+    .outcome-banner-left, .outcome-banner-right { width: 100%; justify-content: flex-start; padding: 48px 24px; }
+    .outcome-banner-content { max-width: 100%; }
+    .outcome-banner-content h3 { font-size: 22px; line-height: 32px; }
+    .outcome-banner-content li { font-size: 16px; line-height: 28px; }
+    .outcome-results-container, .outcome-conclusion-container { min-height: auto; padding: 56px 24px; }
+    .outcome-heading { font-size: 28px; line-height: 36px; }
+    .outcome-subtitle, .result-item h4, .result-item p, .outcome-conclusion-text { font-size: 16px; line-height: 28px; }
+    .results-grid { grid-template-columns: 1fr; row-gap: 24px; }
+    .more-projects-grid { flex-direction: column; height: auto; }
+    .project-showcase-card { width: 100%; height: 490px; }
+    .card-header-text { top: 40px; left: 32px; }
+    .stage-freshtodoor, .stage-healthlink { width: 380px; height: 360px; }
+    .circle-freshtodoor { width: 370px; bottom: -50px; }
+    .phones-freshtodoor { width: 295px; bottom: -18px; }
+    .circle-healthlink { width: 360px; bottom: 0; }
+    .phones-healthlink { width: 275px; bottom: 0; }
+    .cta-footer-wrapper { padding: 56px 24px 36px; }
+    .thank-you-cta { flex-direction: column; align-items: center; text-align: center; gap: 44px; }
+    .cta-left-content { max-width: 100%; }
+    .cta-title { font-size: 38px; }
+    .cta-subtext { margin-bottom: 24px; }
+    .cta-invite { font-size: 18px; margin-bottom: 28px; }
+    .cta-right-visual { width: 340px; height: 370px; }
+    .cta-portrait-img { left: 22px; top: 12px; width: 310px; height: 350px; }
+    .decor-pill-left { left: 2px; top: 200px; width: 40px; height: 125px; }
+    .decor-pill-top { right: 14px; top: 0; width: 82px; height: 26px; }
+    .cs-footer { margin-top: 48px; justify-content: center; }
+}
+
+@media (max-width: 425px) {
+    .hero-section { min-height: 360px; padding: 24px 18px 56px; }
+    .nav-links { gap: 16px; }
+    .nav-item { font-size: 14px; }
+    .btn-contact { font-size: 14px; padding: 10px 22px; }
+    .hero-title { font-size: 34px; line-height: 1.2; text-align: center; }
+    .project-meta { flex-direction: column; gap: 20px; }
+    .cs-process-card { width: calc(100% - 36px); margin-bottom: 44px !important; }
+    .project-showcase-card { height: 410px; }
+    .card-header-text { top: 28px; left: 20px; right: 20px; }
+    .card-header-text h3 { font-size: 20px; }
+    .card-header-text p { font-size: 13px; }
+    .stage-freshtodoor, .stage-healthlink { width: 300px; height: 285px; }
+    .circle-freshtodoor { width: 290px; bottom: -40px; }
+    .phones-freshtodoor { width: 230px; bottom: -14px; }
+    .circle-healthlink { width: 285px; bottom: 0; }
+    .phones-healthlink { width: 215px; bottom: 0; }
+    .cta-title { font-size: 32px; }
+    .cta-invite { font-size: 16px; }
+    .cta-right-visual { width: 290px; height: 320px; }
+    .cta-portrait-img { left: 18px; top: 10px; width: 265px; height: 300px; border-radius: 22px; }
+    .decor-pill-left { left: 0; top: 170px; width: 34px; height: 105px; }
+    .decor-pill-top { right: 12px; top: 0; width: 72px; height: 22px; }
+}
+
+@media (max-width: 375px) {
+    .hero-title { font-size: 30px; }
+    .project-showcase-card { height: 380px; }
+    .stage-freshtodoor, .stage-healthlink { width: 265px; height: 255px; }
+    .circle-freshtodoor { width: 255px; bottom: -35px; }
+    .phones-freshtodoor { width: 202px; bottom: -12px; }
+    .circle-healthlink { width: 250px; bottom: 0; }
+    .phones-healthlink { width: 190px; bottom: 0; }
+    .cta-right-visual { width: 260px; height: 290px; }
+    .cta-portrait-img { left: 16px; top: 10px; width: 238px; height: 270px; }
+    .decor-pill-left { left: 0; top: 150px; width: 30px; height: 95px; }
+    .decor-pill-top { right: 10px; top: 0; width: 64px; height: 20px; }
 }
