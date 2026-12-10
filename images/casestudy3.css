@@ -909,3 +909,10 @@ body {
 @media (max-width: 375px) {
     .project-showcase-card { height: 435px; }
 }
+/* Fix: 769px se 1024px ke darmiyan card height set rakhne ke liye */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .more-projects-grid,
+    .project-showcase-card {
+        height: 560px !important;
+    }
+}
