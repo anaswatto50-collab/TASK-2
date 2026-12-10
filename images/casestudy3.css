@@ -503,13 +503,36 @@ body {
 /* Top-left Text inside Showcase Cards */
 .card-header-text {
     position: absolute;
-    top: 72px;
+    top: 56px;
     left: 115px;
     z-index: 3;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    align-items: flex-start;
+    gap: 10px;
 }
+
+/* Category Badges (Frame 38: H=35px, Padding=0 15px) */
+.project-badge {
+    height: 35px;
+    padding: 0 15px;
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.badge-grocery {
+    background-color: #F36F21;
+}
+
+.badge-health {
+    background-color: #16C79A;
+}
+
 
 .card-header-text h3 {
     font-size: 24px;
@@ -873,4 +896,16 @@ body {
     .cta-portrait-img { left: 16px; top: 10px; width: 238px; height: 270px; }
     .decor-pill-left { left: 0; top: 150px; width: 30px; height: 95px; }
     .decor-pill-top { right: 10px; top: 0; width: 64px; height: 20px; }
+}
+/* Fix: Prevent phone overlap with badge & title on 768px, 425px, 375px */
+@media (max-width: 768px) {
+    .project-showcase-card { height: 550px; }
+}
+
+@media (max-width: 425px) {
+    .project-showcase-card { height: 470px; }
+}
+
+@media (max-width: 375px) {
+    .project-showcase-card { height: 435px; }
 }
