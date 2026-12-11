@@ -5,25 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brittany - Portfolio V2</title>
     <!-- css file ka name -->
-       <link href="https://googleapis.com" rel="stylesheet" />
+      <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index2-style.css">
+     <link rel="stylesheet" href="shared.css">
+    <script src="components.js" defer></script>
 </head>
 <body>
 
     <!-- 1. Navbar aur Hero Section (Wave lines ke saath) -->
     <div class="hero-wrapper">
-        <header class="navbar">
-            <div class="container nav-container">
-                <a href="index2.html" class="logo">
-                    <img src="./images/Brittany.svg" alt="Brittany Logo" />
-                </a>
-                <nav class="nav-links">
-                    <a href="index2.html">Home</a>
-                    <a href="about.html">About</a>
-                    <a href="#contact" class="btn-pill">Contact</a>
-                </nav>
-            </div>
-        </header>
+       <my-navbar></my-navbar>
 
         <section id="home" class="hero">
             <h1>Hi, I’m Brittany</h1>
@@ -84,34 +75,7 @@
     </main>
 
     <!-- 3. Thank You Section -->
-    <section id="contact" class="thank-you">
-        <div class="thank-box">
-            <div class="thank-text">
-                <h2>Thank You!</h2>
-                <p class="small-sub">For sparing some time and review my work.</p>
-                <p class="big-sub">Do you have great idea and want to share.<br>Let’s make something amazing together</p>
-                <a href="#" class="btn-pill">Get in touch with me</a>
-            </div>
-            <!-- Photo aur Side wala Blue Box -->
-            <div class="thank-image">
-                <span class="photo-box"></span>
-                <img src="./images/manphoto.svg" alt="Profile Photo">
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. Footer -->
-    <footer>
-        <div>
-            <a href="#">Privacy policy</a>
-            <a href="#">Cookies policy</a>
-        </div>
-        <div>
-            <a href="#">LinkedIn</a>
-            <a href="#">Behance</a>
-            <a href="#">Dribbble</a>
-        </div>
-    </footer>
+      <my-footer></my-footer>
 
 </body>
 </html>

@@ -4,21 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Grocery Delivery App</title>
-  <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="casestudy.css">
+  <link rel="stylesheet" href="shared.css">
+  <script src="components.js" defer></script>
 </head>
 <body>
 
  <section class="hero">
-  <header class="navbar">
-    <a href="index.html"><img src="./images/Brittany.svg" alt="Brittany" class="logo"></a>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="#contact" class="btn-contact">Contact</a>
-    </nav>
-  </header>
-
+  <my-navbar></my-navbar>
   <div class="hero-text">
     <h1>Grocery<br>Delivery App</h1>
   </div>
@@ -88,7 +82,7 @@
       </div>
 
       <!-- Column 3 -->
-      <div class="process-col">
+      <div class="process-col ">
         <h3><span class="dot"></span>Ideate</h3>
         <ul>
           <li>User Flow</li>
@@ -250,46 +244,7 @@
 </section>
 
 <!-- Thank You & Footer Section -->
-<footer class="thankyou-footer" id="contact">
-  <div class="footer-container">
-    <div class="footer-main">
-      <!-- Left Text & Button (Frame 45) -->
-      <div class="footer-left">
-        <div class="footer-top-text">
-          <h2>Thank You!</h2>
-          <p class="sub-text">For sparing some time and review my work.</p>
-        </div>
-
-        <p class="cta-text">
-          Do you have great idea and want to share.<br>
-          Let's make something amazing together
-        </p>
-
-        <a href="#contact" class="btn-touch">Get in touch with me</a>
-      </div>
-
-      <!-- Right Man Photo + 2 Decorative Pills -->
-      <div class="footer-right">
-        <div class="decor-pill pill-top"></div>
-        <div class="decor-pill pill-left-vertical"></div>
-        <img src="./images/manphoto.svg" alt="Designer Portrait">
-      </div>
-    </div>
-
-    <!-- Bottom Line & Links -->
-    <div class="footer-bottom">
-      <div class="footer-links">
-        <a href="#">Privacy policy</a>
-        <a href="#">Cookies policy</a>
-      </div>
-      <div class="footer-socials">
-        <a href="#">Linkedin</a>
-        <a href="#">Behance</a>
-        <a href="#">Dribbble</a>
-      </div>
-    </div>
-  </div>
-</footer>
+     <my-footer></my-footer>
 
 
 </body>

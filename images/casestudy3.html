@@ -6,8 +6,10 @@
     <title>Case Study 3 - Marketplace Website Redesign</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+      <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="casestudy3.css">
+    <link rel="stylesheet" href="shared.css">
+    <script src="components.js" defer></script>
 </head>
 <body>
 
@@ -20,21 +22,11 @@
         <img src="./images/covercasestudy-3.png" alt="Background Cover" class="hero-bg-image">
 
         <!-- Navbar & Heading Container -->
+         <my-navbar></my-navbar>
         <div class="hero-container">
             
             <!-- Navbar -->
-            <nav class="navbar">
-                <a href="index.html" class="logo">
-                    <img src="./images/Brittany.svg" alt="Brittany Logo">
-                </a>
-
-                <div class="nav-links">
-                    <a href="index.html" class="nav-item">Home</a>
-                    <a href="about.html" class="nav-item">About</a>
-                    <a href="#contact" class="btn-contact">Contact</a>
-                </div>
-            </nav>
-
+             
             <!-- Hero Heading -->
             <div class="hero-content">
                 <h1 class="hero-title">Marketplace<br>Website Redesign</h1>
@@ -325,38 +317,11 @@
         </div>
 
         <!-- PART 2: Thank You CTA & Footer Wrapper -->
-        <div class="cta-footer-wrapper">
-
-            <!-- Thank You CTA Block -->
-            <div class="thank-you-cta">
-                <div class="cta-left-content">
-                    <h2 class="cta-title">Thank You!</h2>
-                    <p class="cta-subtext">For sparing some time and review my work.</p>
-                    <p class="cta-invite">Do you have great idea and want to share.<br>Let’s make something amazing together</p>
-                    <a href="#contact" class="btn-get-in-touch">Get in touch with me</a>
-                </div>
-
-                <div class="cta-right-visual">
-                    <!-- Portrait Image -->
-                    <img src="./images/manphoto.svg" alt="Designer Portrait" class="cta-portrait-img">
-                    <!-- Decorative Outlined Pills (Image ke upar) -->
-                    <span class="decor-pill-left"></span>
-                    <span class="decor-pill-top"></span>
-                </div>
-            </div>
-
-            <!-- Footer Bar (Sirf Privacy policy & Cookies policy left side par) -->
-            <footer class="cs-footer">
-                <div class="footer-links">
-                    <a href="#">Privacy policy</a>
-                    <a href="#">Cookies policy</a>
-                </div>
-            </footer>
+          <my-footer></my-footer>
 
         </div>
 
     </section>
-
 
 </body>
 </html>

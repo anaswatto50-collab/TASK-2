@@ -43,59 +43,6 @@ body {
     margin: 0 auto;
 }
 
-/* Navbar (X: 128, Y: 50, W: 1184, H: 52) */
-.navbar {
-    position: absolute;
-    top: 50px;
-    left: 128px;
-    width: 1184px;
-    height: 52px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo img {
-    height: 36px;
-    width: auto;
-    display: block;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-.nav-item {
-    text-decoration: none;
-    color: #0B0D17;
-    font-size: 16px;
-    font-weight: 600;
-    transition: color 0.2s ease;
-}
-
-.nav-item:hover {
-    color: #2563EB;
-}
-
-.btn-contact {
-    text-decoration: none;
-    background-color: #2563EB;
-    color: #FFFFFF;
-    font-size: 16px;
-    font-weight: 600;
-    padding: 14px 32px;
-    border-radius: 50px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    transition: background-color 0.2s ease;
-}
-
-.btn-contact:hover {
-    background-color: #1D4ED8;
-}
 
 /* Main Heading (X: 128, Y: 166, W: 1199, Font: 96px Bold) */
 .hero-content {
@@ -750,7 +697,7 @@ body {
    ========================================= */
 
 @media (max-width: 1280px) {
-    .navbar, .hero-content {
+     .hero-content {
         left: 60px;
         width: calc(100% - 120px);
     }
@@ -775,7 +722,6 @@ body {
 
 @media (max-width: 1024px) {
     .hero-section { height: 500px; }
-    .navbar { top: 36px; left: 40px; width: calc(100% - 80px); }
     .hero-content { top: 150px; left: 40px; width: calc(100% - 80px); }
     .hero-title { font-size: 64px; }
     .about-project-container { padding: 70px 40px 90px; gap: 48px; min-height: auto; }
@@ -808,8 +754,6 @@ body {
 @media (max-width: 768px) {
     .hero-section { height: auto; min-height: 420px; padding: 28px 24px 72px; display: flex; flex-direction: column; align-items: center; }
     .hero-container { display: flex; flex-direction: column; align-items: center; text-align: center; }
-    .navbar { position: static; width: 100%; height: auto; flex-direction: column; gap: 20px; margin-bottom: 48px; }
-    .nav-links { gap: 24px; }
     .hero-content { position: static; width: 100%; display: flex; justify-content: center; }
     .hero-title { font-size: 46px; letter-spacing: -1px; text-align: center; }
     .about-project-container { flex-direction: column; padding: 56px 24px 64px; gap: 36px; }
@@ -861,9 +805,6 @@ body {
 
 @media (max-width: 425px) {
     .hero-section { min-height: 360px; padding: 24px 18px 56px; }
-    .nav-links { gap: 16px; }
-    .nav-item { font-size: 14px; }
-    .btn-contact { font-size: 14px; padding: 10px 22px; }
     .hero-title { font-size: 34px; line-height: 1.2; text-align: center; }
     .project-meta { flex-direction: column; gap: 20px; }
     .cs-process-card { width: calc(100% - 36px); margin-bottom: 44px !important; }

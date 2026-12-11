@@ -1,0 +1,422 @@
+/* =========================================
+   SHARED NAVBAR & FOOTER STYLES (All 6 Pages)
+   ========================================= */
+
+/* Scrollbar ki wajah se navbar hilne se rokne ke liye */
+html {
+  overflow-y: scroll !important;
+}
+
+/* --- Navbar (100% Identical on All 6 Pages) --- */
+my-navbar {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+my-navbar .navbar {
+  max-width: 1440px !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  padding: 40px 128px 20px !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  z-index: 999 !important;
+  box-sizing: border-box !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+my-navbar .logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+my-navbar .logo img {
+  height: 36px !important;
+  width: auto !important;
+  display: block !important;
+}
+
+my-navbar .nav-links {
+  display: flex !important;
+  align-items: center !important;
+  gap: 40px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+my-navbar .nav-links .nav-item {
+  text-decoration: none !important;
+  color: #080D17 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  transition: color 0.2s ease !important;
+}
+
+my-navbar .nav-links .nav-item:hover {
+  color: #2563EB !important;
+}
+
+my-navbar .nav-links .btn-contact {
+  text-decoration: none !important;
+  background-color: #2563EB !important;
+  color: #FFFFFF !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  padding: 14px 32px !important;
+  margin: 0 !important;
+  border-radius: 50px !important;
+  border: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background-color 0.2s ease !important;
+}
+
+my-navbar .nav-links .btn-contact:hover {
+  background-color: #1D4ED8 !important;
+  color: #FFFFFF !important;
+}
+
+/* --- Thank You CTA & Footer Wrapper --- */
+my-footer {
+  display: block;
+  width: 100%;
+}
+
+.cta-footer-wrapper {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 100px 175px 45px 128px;
+}
+
+.thank-you-cta {
+  position: relative;
+  width: 1137px;
+  height: 523px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cta-left-content {
+  padding-top: 86px;
+  max-width: 520px;
+}
+
+.cta-title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #080D17;
+  margin-bottom: 12px;
+}
+
+.cta-subtext {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #5C6470;
+  margin-bottom: 44px;
+}
+
+.cta-invite {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #080D17;
+  margin-bottom: 36px;
+}
+
+.btn-get-in-touch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 15px 34px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-get-in-touch:hover {
+  background-color: #1D4ED8;
+}
+
+.cta-right-visual {
+  position: relative;
+  width: 493px;
+  height: 523px;
+}
+
+.cta-portrait-img {
+  position: absolute;
+  left: 39px;
+  top: 17px;
+  width: 454px;
+  height: 506px;
+  object-fit: cover;
+  border-radius: 30px;
+  z-index: 1;
+}
+
+.decor-pill-left {
+  position: absolute;
+  left: 12px;
+  top: 297px;
+  width: 55px;
+  height: 178px;
+  border: 1.5px solid #2563EB;
+  border-radius: 30px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.decor-pill-top {
+  position: absolute;
+  right: 22px;
+  top: 0;
+  width: 110px;
+  height: 34px;
+  border: 1.5px solid #C27CFA;
+  border-radius: 30px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* --- Footer Bar --- */
+.cs-footer {
+  width: 1184px;
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid #E5E7EB;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-links a {
+  font-size: 13px;
+  font-weight: 400;
+  color: #9CA3AF;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #080D17;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (Navbar & Footer)
+   ========================================= */
+
+@media (max-width: 1280px) {
+  .navbar {
+    padding: 36px 60px 20px;
+  }
+  .cta-footer-wrapper {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+  .thank-you-cta,
+  .cs-footer {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 32px 40px 20px;
+  }
+  .cta-footer-wrapper {
+    padding: 70px 40px 40px;
+  }
+  .thank-you-cta {
+    height: auto;
+    align-items: center;
+    gap: 32px;
+  }
+  .cta-left-content {
+    padding-top: 0;
+    flex: 1;
+  }
+  .cta-right-visual {
+    width: 380px;
+    height: 410px;
+    flex-shrink: 0;
+  }
+  .cta-portrait-img {
+    left: 26px;
+    top: 14px;
+    width: 350px;
+    height: 390px;
+  }
+  .decor-pill-left {
+    left: 4px;
+    top: 225px;
+    width: 44px;
+    height: 140px;
+  }
+  .decor-pill-top {
+    right: 16px;
+    top: 0;
+    width: 90px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 28px 24px 20px;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .nav-links {
+    gap: 24px;
+  }
+  .cta-footer-wrapper {
+    padding: 56px 24px 36px;
+  }
+  .thank-you-cta {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 44px;
+  }
+  .cta-left-content {
+    max-width: 100%;
+  }
+  .cta-title {
+    font-size: 38px;
+  }
+  .cta-subtext {
+    margin-bottom: 24px;
+  }
+  .cta-invite {
+    font-size: 18px;
+    margin-bottom: 28px;
+  }
+  .cta-right-visual {
+    width: 340px;
+    height: 370px;
+  }
+  .cta-portrait-img {
+    left: 22px;
+    top: 12px;
+    width: 310px;
+    height: 350px;
+  }
+  .decor-pill-left {
+    left: 2px;
+    top: 200px;
+    width: 40px;
+    height: 125px;
+  }
+  .decor-pill-top {
+    right: 14px;
+    top: 0;
+    width: 82px;
+    height: 26px;
+  }
+  .cs-footer {
+    margin-top: 48px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 425px) {
+  .navbar {
+    padding: 24px 18px 16px;
+  }
+  .nav-links {
+    gap: 16px;
+  }
+  .nav-item {
+    font-size: 14px;
+  }
+  .btn-contact {
+    font-size: 14px;
+    padding: 10px 22px;
+  }
+  .cta-title {
+    font-size: 32px;
+  }
+  .cta-invite {
+    font-size: 16px;
+  }
+  .cta-right-visual {
+    width: 290px;
+    height: 320px;
+  }
+  .cta-portrait-img {
+    left: 18px;
+    top: 10px;
+    width: 265px;
+    height: 300px;
+    border-radius: 22px;
+  }
+  .decor-pill-left {
+    left: 0;
+    top: 170px;
+    width: 34px;
+    height: 105px;
+  }
+  .decor-pill-top {
+    right: 12px;
+    top: 0;
+    width: 72px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 375px) {
+  .cta-right-visual {
+    width: 260px;
+    height: 290px;
+  }
+  .cta-portrait-img {
+    left: 16px;
+    top: 10px;
+    width: 238px;
+    height: 270px;
+  }
+  .decor-pill-left {
+    left: 0;
+    top: 150px;
+    width: 30px;
+    height: 95px;
+  }
+  .decor-pill-top {
+    right: 10px;
+    top: 0;
+    width: 64px;
+    height: 20px;
+  }
+}

@@ -17,57 +17,6 @@ body {
   padding: 0 24px;
 }
 
-/* Header / Navbar */
-.navbar {
-  padding: 28px 0;
-  background-color: #ffffff;
-}
-
-.nav-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo img {
-  height: 34px;
-  display: block;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 40px;
-}
-
-.nav-links a {
-  text-decoration: none;
-  color: #000000;
-  font-size: 15px;
-  font-weight: 600;
-  transition: color 0.2s ease;
-}
-
-.nav-links a:hover {
-  color: #2455f6;
-}
-
-.btn-pill {
-  background-color: #2455f6;
-  color: #ffffff !important;
-  padding: 10px 28px;
-  border-radius: 50px;
-  font-size: 14px;
-  font-weight: 500 !important;
-  text-decoration: none;
-  display: inline-block;
-  transition: background-color 0.2s ease;
-}
-
-.btn-pill:hover {
-  background-color: #1a44d1;
-}
-
 /* Hero Section */
 .hero-section {
   padding: 40px 0 40px;

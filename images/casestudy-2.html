@@ -8,24 +8,18 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="casestudy-2.css">
+  <link rel="stylesheet" href="shared.css">
+  <script src="components.js" defer></script>
 </head>
 <body>
 
   <!-- Section 1: Header & Hero Banner -->
   <section class="hero-section">
+    <my-navbar></my-navbar>
     <div class="container">
       
       <!-- Top Navbar -->
-      <header class="navbar">
-        <div class="logo">
-          <img src="./images/Brittany.svg" alt="Brittany Logo">
-        </div>
-        <nav class="nav-links">
-          <a href="#">Home</a>
-          <a href="#">About</a>
-          <a href="#" class="contact-btn">Contact</a>
-        </nav>
-      </header>
+
 
       <!-- Main Left-Aligned Heading -->
       <div class="hero-content">
@@ -323,44 +317,7 @@
     </div>
   </section>
   <!-- Section 10: Thank You & Footer -->
-  <footer class="thankyou-footer">
-    <div class="thankyou-container">
-      
-      <div class="thankyou-row">
-        
-        <!-- Left Text & Button -->
-        <div class="thankyou-text-box">
-          <h2>Thank You!</h2>
-          <p class="thankyou-line-1">For sparing some time and review my work.</p>
-          <p class="thankyou-line-2">Do you have great idea and want to share.<br>Let’s make something amazing together</p>
-          <a href="#" class="thankyou-btn">Get in touch with me</a>
-        </div>
-
-        <!-- Right Man Image + Decorative Pills -->
-        <div class="thankyou-image-box">
-          <span class="blue-vertical-pill"></span>
-          <span class="gray-horizontal-pill"></span>
-          <img src="./images/manphoto.svg" alt="Portrait" class="thankyou-man-img">
-        </div>
-
-      </div>
-
-      <!-- Bottom Links Bar -->
-      <div class="footer-links-row">
-        <div class="footer-left-links">
-          <a href="#">Privacy policy</a>
-          <a href="#">Cookies policy</a>
-        </div>
-
-        <div class="footer-right-links">
-          <a href="#">LinkedIn</a>
-          <a href="#">Behance</a>
-          <a href="#">Dribbble</a>
-        </div>
-      </div>
-
-    </div>
-  </footer>
+     <my-footer></my-footer>
 
   </body>
   </html>
