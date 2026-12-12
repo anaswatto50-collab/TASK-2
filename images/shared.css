@@ -60,6 +60,7 @@ my-navbar .nav-links .nav-item {
   font-size: 16px !important;
   font-weight: 600 !important;
   line-height: 1.2 !important;
+  white-space: nowrap !important;
   letter-spacing: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
